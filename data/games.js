@@ -50,6 +50,23 @@ export const games = [
     technologies: ['HTML', 'CSS', 'JavaScript'],
     url: 'games/memory-game.html',
     comingSoon: false
+  },
+
+  {
+    id: 'space-defender',
+    icon: 'fas fa-rocket',
+    title: { ar: 'مدافع الفضاء', en: 'Space Defender' },
+    description: {
+      ar: 'لعبة إطلاق نار فضائية بموجات أعداء متصاعدة وزعيم كل 5 موجات. اجمع الدرع والإطلاق السريع وقوة النيران، وابنِ مضاعف نقاط لتحطيم رقمك القياسي.',
+      en: 'A space shooter with escalating enemy waves and a boss every 5 waves. Collect shields, rapid fire and weapon upgrades, and build a score multiplier to beat your record.'
+    },
+    controls: {
+      ar: 'التحكم: اسحب بإصبعك أو حرّك الماوس أو الأسهم / WASD. الإطلاق تلقائي، و P للإيقاف المؤقت',
+      en: 'Controls: drag with your finger, move the mouse, or use arrows / WASD. Auto-fire, P to pause'
+    },
+    technologies: ['Canvas', 'JavaScript', 'Web Audio'],
+    url: 'games/space-defender.html',
+    comingSoon: false
   }
 ];
 
