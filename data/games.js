@@ -13,6 +13,7 @@ export const games = [
     },
     technologies: ['Three.js', 'JavaScript', 'WebGL'],
     url: 'games/road-rush.html',
+    credit: 'https://arab-web.vercel.app',
     comingSoon: false
   },
   
@@ -30,6 +31,7 @@ export const games = [
     },
     technologies: ['Three.js', 'JavaScript', 'WebGL'],
     url: 'games/3D-Racing.html',
+    credit: 'https://arab-web.vercel.app',
     comingSoon: false
   },
 
