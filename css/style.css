@@ -1,5 +1,13 @@
 * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Cairo', sans-serif; }
-html { scroll-behavior: smooth; }
+html { scroll-behavior: smooth; -webkit-tap-highlight-color: transparent; }
+*, *::before, *::after { -webkit-tap-highlight-color: transparent; }
+body { -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
+input, textarea, select, [contenteditable="true"] { -webkit-user-select: text; user-select: text; }
+::selection { background: transparent; }
+input::selection, textarea::selection { background: rgba(16, 185, 129, 0.3); }
+a, button, [tabindex], .game-card, .project-card, .carousel { outline: none; }
+:focus:not(:focus-visible) { outline: none; }
+img, svg { -webkit-user-drag: none; user-drag: none; }
 body {
     background-color: var(--bg);
     color: var(--text);
@@ -414,6 +422,8 @@ html[dir="rtl"] .lightbox-nav i { transform: scaleX(-1); }
 .game-body .game-controls { font-size: 0.82rem; flex-grow: 1; }
 .game-body .game-controls i { color: var(--primary); margin-inline-end: 4px; }
 .game-body .project-tech-tags { margin-bottom: 18px; }
+.game-credit { display: inline-flex; align-items: center; gap: 6px; align-self: flex-start; margin-bottom: 14px; font-size: 0.82rem; font-weight: 700; color: var(--gold); transition: var(--transition-fast); }
+.game-credit:hover { color: var(--primary); text-decoration: underline; }
 .game-play-btn { width: 100%; justify-content: center; border: none; cursor: pointer; font-family: 'Cairo', sans-serif; }
 .game-play-btn:disabled { opacity: 0.55; cursor: not-allowed; }
 
