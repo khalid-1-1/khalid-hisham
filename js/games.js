@@ -3,8 +3,8 @@ import { createCarousel } from './carousel.js';
 import { openFrame } from './frame-modal.js';
 
 const ui = {
-    ar: { play: 'العب الآن', newTab: 'فتح في صفحة مستقلة', close: 'إغلاق اللعبة', soon: 'قريباً', empty: 'ألعاب جديدة قريباً', dialog: 'نافذة اللعبة' },
-    en: { play: 'Play now', newTab: 'Open in a new page', close: 'Close game', soon: 'Coming soon', empty: 'More games coming soon', dialog: 'Game window' }
+    ar: { play: 'العب الآن', newTab: 'فتح في صفحة مستقلة', close: 'إغلاق اللعبة', soon: 'قريباً', empty: 'ألعاب جديدة قريباً', dialog: 'نافذة اللعبة', credit: 'الكود من منصة ARAB WEB' },
+    en: { play: 'Play now', newTab: 'Open in a new page', close: 'Close game', soon: 'Coming soon', empty: 'More games coming soon', dialog: 'Game window', credit: 'Code from ARAB WEB platform' }
 };
 
 const roadSvg = `<svg viewBox="0 0 400 170" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -45,6 +45,7 @@ function renderGames() {
                 <h4>${g.title[lang] || g.title.ar}</h4>
                 <p>${g.description[lang] || g.description.ar}</p>
                 <p class="game-controls"><i class="fas fa-keyboard" aria-hidden="true"></i> <span>${g.controls[lang] || g.controls.ar}</span></p>
+                ${g.credit ? `<a class="game-credit" href="${g.credit}" target="_blank" rel="noopener noreferrer"><i class="fas fa-link" aria-hidden="true"></i> <span>${t().credit}</span></a>` : ''}
                 <div class="project-tech-tags">${g.technologies.map(x => `<span>${x}</span>`).join('')}</div>
                 <button type="button" class="btn btn-primary game-play-btn" data-game="${g.id}"${g.comingSoon ? ' disabled' : ''}>
                     <i class="fas fa-play" aria-hidden="true"></i> <span>${g.comingSoon ? t().soon : t().play}</span>
