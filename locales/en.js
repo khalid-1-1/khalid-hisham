@@ -1,5 +1,6 @@
 export default {
     nav_home: "Home", nav_about: "About", nav_games: "Games", nav_tools: "Tools", nav_projects: "Projects", nav_skills: "Skills",
+    nav_certificates: "Certificates",
     nav_gallery: "My Journey", nav_hobbies: "Personal Side",
     nav_quran: "Quran Journey",
     nav_media: "Quran & Nasheeds", nav_contact: "Contact",
@@ -24,6 +25,9 @@ export default {
     gallery_subtitle: "My Journey", gallery_title: "From Childhood to Today",
     gallery_young: "Me as a Kid", gallery_university: "At University", gallery_old: "Me Now",
     gallery_no_photo: "Photo coming soon",
+
+    certs_subtitle: "Achievements", certs_title: "My Certificates",
+    certs_note: "Click any certificate to enlarge it.",
 
     hobbies_subtitle: "Free Time", hobbies_title: "My Hobbies & Interests",
     hobby_swim: "Swimming", hobby_code: "Programming", hobby_games: "Gaming",

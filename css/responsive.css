@@ -45,8 +45,8 @@ html[dir="ltr"] .nav-menu.active { left: 0; }
 }
 
 @media (min-width: 901px) and (max-width: 1120px) {
-    .nav-menu { gap: 16px; }
-    .nav-link { font-size: 0.88rem; }
+    .nav-menu { gap: 12px; }
+    .nav-link { font-size: 0.84rem; white-space: nowrap; }
 }
 
 

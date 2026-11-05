@@ -1,9 +1,8 @@
 document.addEventListener('DOMContentLoaded', () => {
-    const frames = document.querySelectorAll('.journey-frame');
-    if (!frames.length) return;
+    const FRAME_SEL = '.journey-frame, .cert-frame';
 
-
-    frames.forEach(frame => {
+    // Loading state for the journey photos
+    document.querySelectorAll('.journey-frame').forEach(frame => {
         const img = frame.querySelector('img');
         if (!img) return;
         const alreadyLoaded = img.complete && img.naturalWidth > 0;
@@ -15,9 +14,11 @@ document.addEventListener('DOMContentLoaded', () => {
             frame.classList.remove('img-loading');
             frame.classList.add('no-image');
         });
+        frame.setAttribute('tabindex', '0');
+        frame.setAttribute('role', 'button');
     });
 
-    // Lightbox
+    // Lightbox (shared by the journey photos and the certificates)
     const overlay = document.getElementById('lightbox-overlay');
     const lightboxImg = document.getElementById('lightbox-img');
     const closeBtn = document.getElementById('lightbox-close');
@@ -30,8 +31,12 @@ document.addEventListener('DOMContentLoaded', () => {
     let images = [];
     let index = 0;
 
-    function availableImages() {
-        return Array.from(document.querySelectorAll('.journey-frame:not(.no-image) img'));
+    // Navigation stays inside the section the clicked image belongs to
+    function availableImages(frame) {
+        const scope = frame.closest('section') || document;
+        return Array.from(scope.querySelectorAll(
+            '.journey-frame:not(.no-image) img, .cert-frame:not(.no-image) img'
+        ));
     }
 
     function updateNavState() {
@@ -50,8 +55,10 @@ document.addEventListener('DOMContentLoaded', () => {
         updateNavState();
     }
 
-    function openLightbox(imgEl) {
-        images = availableImages();
+    function openLightbox(frame) {
+        const imgEl = frame.querySelector('img');
+        if (!imgEl) return;
+        images = availableImages(frame);
         const startIndex = images.indexOf(imgEl);
         overlay.classList.add('active');
         document.body.style.overflow = 'hidden';
@@ -64,24 +71,14 @@ document.addEventListener('DOMContentLoaded', () => {
         overlay.classList.remove('active');
         document.body.style.overflow = '';
         lightboxImg.src = '';
-        if (lastFocusedEl) lastFocusedEl.focus();
+        if (lastFocusedEl && document.contains(lastFocusedEl)) lastFocusedEl.focus();
     }
 
-    frames.forEach(frame => {
-        frame.setAttribute('tabindex', '0');
-        frame.setAttribute('role', 'button');
-        frame.addEventListener('click', () => {
-            if (frame.classList.contains('no-image')) return;
-            const img = frame.querySelector('img');
-            if (img) openLightbox(img);
-        });
-        frame.addEventListener('keydown', (e) => {
-            if ((e.key === 'Enter' || e.key === ' ') && !frame.classList.contains('no-image')) {
-                e.preventDefault();
-                const img = frame.querySelector('img');
-                if (img) openLightbox(img);
-            }
-        });
+    // Delegated, so frames rendered later (certificates, language switch) work too
+    document.addEventListener('click', (e) => {
+        const frame = e.target.closest(FRAME_SEL);
+        if (!frame || frame.classList.contains('no-image')) return;
+        openLightbox(frame);
     });
 
     closeBtn.addEventListener('click', closeLightbox);
@@ -89,7 +86,14 @@ document.addEventListener('DOMContentLoaded', () => {
     nextBtn.addEventListener('click', (e) => { e.stopPropagation(); showImage(index + 1); });
     overlay.addEventListener('click', (e) => { if (e.target === overlay) closeLightbox(); });
     document.addEventListener('keydown', (e) => {
-        if (!overlay.classList.contains('active')) return;
+        if (!overlay.classList.contains('active')) {
+            const frame = e.target.closest && e.target.closest(FRAME_SEL);
+            if (frame && e.target === frame && (e.key === 'Enter' || e.key === ' ') && !frame.classList.contains('no-image')) {
+                e.preventDefault();
+                openLightbox(frame);
+            }
+            return;
+        }
         if (e.key === 'Escape') closeLightbox();
         else if (e.key === 'ArrowRight') showImage(index + 1);
         else if (e.key === 'ArrowLeft') showImage(index - 1);

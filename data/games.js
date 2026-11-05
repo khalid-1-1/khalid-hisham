@@ -53,6 +53,23 @@ export const games = [
   },
 
   {
+    id: 'xo-game',
+    icon: 'fas fa-hashtag',
+    title: { ar: 'إكس أو', en: 'Tic-Tac-Toe (XO)' },
+    description: {
+      ar: 'إكس أو بقواعد تحددها بنفسك: لوحة من 3×3 لحد 8×8، وعدد العلامات اللازمة للفوز، وتلعب ضد الكمبيوتر بأربع مستويات أو مع صاحبك على نفس الجهاز.',
+      en: 'Tic-Tac-Toe with rules you set: boards from 3×3 up to 8×8, a custom win length, and four AI levels, or two players on the same device.'
+    },
+    controls: {
+      ar: 'التحكم: بالماوس أو باللمس',
+      en: 'Controls: mouse or touch'
+    },
+    technologies: ['HTML', 'CSS', 'JavaScript'],
+    url: 'games/xo-game.html',
+    comingSoon: false
+  },
+
+  {
     id: 'space-defender',
     icon: 'fas fa-rocket',
     title: { ar: 'مدافع الفضاء', en: 'Space Defender' },

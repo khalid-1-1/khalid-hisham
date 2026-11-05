@@ -468,3 +468,21 @@ html[dir="ltr"] .carousel-slide { direction: ltr; }
 @media (prefers-reduced-motion: reduce) {
     .carousel-track, .carousel-slide { transition: none; }
 }
+
+/* Certificates */
+.certs-grid { display: flex; flex-wrap: wrap; justify-content: center; gap: 28px; max-width: 980px; margin: 0 auto; }
+.cert-card { margin: 0; text-align: center; flex: 0 1 300px; min-width: 0; }
+.cert-frame { position: relative; width: 100%; aspect-ratio: 1754 / 1241; border-radius: 16px; overflow: hidden; border: 1px solid var(--border); background: var(--surface); cursor: zoom-in; transition: var(--transition-fast); }
+.cert-frame:not(.no-image):hover, .cert-frame:focus-visible { transform: translateY(-6px); border-color: var(--primary); box-shadow: var(--shadow-lift); }
+.cert-frame:focus-visible { outline: 2px solid var(--primary); outline-offset: 3px; }
+.cert-frame img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.5s ease; }
+.cert-frame:not(.no-image):hover img { transform: scale(1.04); }
+.cert-frame.no-image img { display: none; }
+.cert-zoom { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; background: rgba(6, 10, 20, 0.45); color: #fff; font-size: 1.6rem; opacity: 0; transition: opacity 0.25s ease; pointer-events: none; }
+.cert-frame:not(.no-image):hover .cert-zoom, .cert-frame:focus-visible .cert-zoom { opacity: 1; }
+.cert-placeholder { display: none; position: absolute; inset: 0; align-items: center; justify-content: center; color: var(--primary); font-size: 2rem; }
+.cert-frame.no-image .cert-placeholder { display: flex; }
+.cert-meta { margin-top: 14px; }
+.cert-meta h4 { font-size: 1rem; font-weight: 700; line-height: 1.6; }
+.cert-meta span { display: block; margin-top: 4px; color: var(--text-muted); font-size: 0.82rem; }
+@media (hover: none) { .cert-zoom { display: none; } }

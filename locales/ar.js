@@ -2,6 +2,7 @@ export default {
     nav_home: "الرئيسية", nav_about: "من أنا", nav_games: "ألعابي", nav_tools: "أدواتي", nav_projects: "مشاريعي", nav_skills: "مهاراتي",
     nav_gallery: "رحلتي بالصور", nav_hobbies: "الجانب الشخصي",
     nav_quran: "رحلتي مع القرآن",
+    nav_certificates: "شهاداتي",
     nav_media: "قرآن وأناشيد", nav_contact: "تواصل",
 
     hero_eyebrow: "بسم الله الرحمن الرحيم",
@@ -24,6 +25,9 @@ export default {
     gallery_subtitle: "رحلتي", gallery_title: "من الطفولة للنهاردة",
     gallery_young: "وأنا صغير", gallery_university: "في الجامعة", gallery_old: "أنا دلوقتي",
     gallery_no_photo: "الصورة قيد الإضافة",
+
+    certs_subtitle: "إنجازاتي", certs_title: "شهاداتي",
+    certs_note: "دوس على أي شهادة لتكبيرها.",
 
     hobbies_subtitle: "وقت الفراغ", hobbies_title: "هواياتي واهتماماتي",
     hobby_swim: "السباحة", hobby_code: "البرمجة", hobby_games: "الألعاب",
