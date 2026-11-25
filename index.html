@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>خالد هشام® | معماري رقمي وتقني مبدع</title>
+<meta name="description" content="الموقع الشخصي لخالد هشام — مطوّر برمجيات وصانع أدوات وتجارب تفاعلية على الويب، ودارس المساحة والخرائط الرقمية بجامعة بنها.">
+<meta name="theme-color" content="#0e1011">
+<meta name="color-scheme" content="dark light">
+<link rel="canonical" href="https://khalid-1-1.github.io/khalid-hisham/">
+
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://khalid-1-1.github.io/khalid-hisham/">
+<meta property="og:site_name" content="KHALID HISHAM®">
+<meta property="og:locale" content="ar_EG">
+<meta property="og:title" content="خالد هشام® | معماري رقمي وتقني مبدع">
+<meta property="og:description" content="الموقع الشخصي لخالد هشام — مطوّر برمجيات وصانع أدوات وتجارب تفاعلية على الويب، ودارس المساحة والخرائط الرقمية بجامعة بنها.">
+<meta property="og:image" content="https://khalid-1-1.github.io/khalid-hisham/images/og-cover.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="خالد هشام® | معماري رقمي وتقني مبدع">
+<meta name="twitter:description" content="الموقع الشخصي لخالد هشام — مطوّر برمجيات وصانع أدوات وتجارب تفاعلية على الويب، ودارس المساحة والخرائط الرقمية بجامعة بنها.">
+<meta name="twitter:image" content="https://khalid-1-1.github.io/khalid-hisham/images/og-cover.png">
+
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="images/favicon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="images/favicon-180.png">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    { "@type": "WebSite", "@id": "https://khalid-1-1.github.io/khalid-hisham/#site", "url": "https://khalid-1-1.github.io/khalid-hisham/", "name": "KHALID HISHAM®", "inLanguage": ["ar", "en"] },
+    { "@type": "Person", "@id": "https://khalid-1-1.github.io/khalid-hisham/#person", "name": "Khalid Hisham", "alternateName": "خالد هشام",
+      "url": "https://khalid-1-1.github.io/khalid-hisham/", "image": "https://khalid-1-1.github.io/khalid-hisham/images/khalid-avatar.jpg",
+      "jobTitle": "Software developer & student of Surveying and Digital Mapping", "nationality": "Egyptian",
+      "alumniOf": { "@type": "CollegeOrUniversity", "name": "Benha University — Faculty of Arts" },
+      "knowsAbout": ["JavaScript", "Web development", "Automation", "Node.js", "Three.js", "GIS", "Digital mapping"],
+      "sameAs": ["https://github.com/khalid-1-1", "https://www.linkedin.com/in/khalid-hisham-9a4353376", "https://t.me/khalid_asta", "https://instagram.com/khalid_gaballah", "https://www.facebook.com/Jhulio.900"] }
+  ]
+}
+</script>
+
+<!-- Theme + language are applied before first paint (no flash). -->
+<script>
+(function () {
+  var d = document.documentElement; d.classList.add('js');
+  try {
+    var th = localStorage.getItem('khalid-theme'); d.dataset.theme = th === 'light' ? 'light' : 'dark';
+    var lg = localStorage.getItem('khalid-lang') === 'en' ? 'en' : 'ar'; d.lang = lg; d.dir = lg === 'ar' ? 'rtl' : 'ltr';
+  } catch (e) {}
+})();
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Amiri+Quran&display=swap">
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/sections.css">
+<link rel="modulepreload" href="js/main.js">
+</head>
+<body>
+<a class="skip-link" href="#main" data-i18n="skip">تخطَّ إلى المحتوى</a>
+
+<div class="loader" role="status" aria-live="polite">
+  <div class="loader__mark"><span class="loader__logo">KH<sup>®</sup></span><span class="loader__bar"></span><span class="sr-only" data-i18n="loading">جارٍ التحميل</span></div>
+</div>
+<div class="scroll-progress" aria-hidden="true"><div class="scroll-progress__bar"></div></div>
+
+<header class="nav" id="nav">
+  <div class="container nav__inner">
+    <a class="brand" href="#home" aria-label="KHALID HISHAM®"><span class="brand__mark">K</span>KHALID HISHAM<sup>®</sup></a>
+    <nav class="nav__links" id="nav-links" data-i18n-attr="aria-label:nav.main" aria-label="التنقل الرئيسي"></nav>
+    <div class="nav__tools">
+      <button class="pill-toggle" id="lang-toggle" type="button" data-i18n-attr="aria-label:lang.switch" aria-label="التبديل إلى English"><span data-i18n="lang.label">EN</span></button>
+      <button class="icon-btn theme-toggle" id="theme-toggle" type="button" data-i18n-attr="aria-label:theme.switch" aria-label="تبديل الوضع الداكن / النهاري">
+        <svg class="icon icon--sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        <svg class="icon icon--moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      </button>
+      <button class="icon-btn menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="drawer" aria-label="فتح القائمة"></button>
+    </div>
+  </div>
+</header>
+<div class="drawer" id="drawer"><nav class="drawer__list" id="drawer-list" data-i18n-attr="aria-label:nav.main" aria-label="التنقل الرئيسي"></nav></div>
+
+<main id="main">
+  <!-- ============ HERO ============ -->
+  <section id="home" class="hero grain" aria-labelledby="hero-title">
+    <div class="hero__grid bg-grid" aria-hidden="true"></div>
+    <canvas class="hero__canvas" id="hero-canvas" aria-hidden="true"></canvas>
+    <div class="container hero__inner">
+      <div class="hero__main">
+        <p class="hero__role eyebrow"><span data-i18n="hero.role">معماري رقمي · تقني مبدع</span></p>
+        <h1 class="hero__name" id="hero-title" data-i18n-html="hero.name"><span class="line"><span>خالد</span></span><span class="line"><span>هشام<sup>®</sup></span></span></h1>
+        <p class="hero__lede" data-i18n-html="hero.lede">أبني <b>برمجيات وأنظمة أتمتة وأدوات وتجارب تفاعلية</b> على الويب، وأدرس <b>المساحة والخرائط الرقمية</b> بجامعة بنها لأربط الكود بالمكان والبيانات الجغرافية.</p>
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="#projects"><span data-i18n="hero.cta.work">استكشف الأعمال</span><span id="hero-arrow-cta"></span></a>
+          <a class="btn" href="#contact" data-i18n="hero.cta.contact">تواصل معي</a>
+        </div>
+        <div class="socials" id="hero-socials"></div>
+      </div>
+      <div class="hero__bottom">
+        <div class="hud" aria-hidden="true">
+          <span><i>▸</i> <span data-i18n="hud.location">LOC</span> <b id="hud-loc"></b></span>
+          <span class="hide-sm"><span data-i18n="hud.time">CAIRO</span> <b id="hud-time">--:--:--</b></span>
+          <span class="hide-sm"><span data-i18n="hud.cursor">CURSOR</span> <b id="hud-cursor">0000 · 0000</b></span>
+          <span><span data-i18n="hud.scroll">SCROLL</span> <b id="hud-scroll">000%</b></span>
+        </div>
+        <a class="hero__scroll" href="#about"><span class="ln" aria-hidden="true"></span><span data-i18n="hero.scroll">مرّر للأسفل</span></a>
+      </div>
+      <figure class="hero__card frame" aria-hidden="true">
+        <img src="images/khalid-avatar.jpg" alt="" width="700" height="700" fetchpriority="low" decoding="async">
+        <figcaption><span>KH—2026</span><span>BENHA UNIV.</span></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <div class="marquee" aria-hidden="true"><div class="marquee__track" id="marquee-track"></div></div>
+
+  <!-- ============ ABOUT ============ -->
+  <section id="about" class="section" aria-labelledby="about-title">
+    <div class="container">
+      <div class="sec-head reveal"><span class="eyebrow" data-i18n="about.index">01 — نبذة</span><h2 id="about-title" data-i18n="about.title">أتعلّم بالبناء.</h2></div>
+      <div class="about__grid">
+        <div class="reveal">
+          <p class="about__lead" data-i18n-html="about.lead"></p>
+          <p class="about__body" data-i18n="about.body"></p>
+          <div class="path" id="about-path"></div>
+          <div class="path" id="about-workflow"></div>
+        </div>
+        <div class="reveal" style="--d:1">
+          <h3 class="sr-only" data-i18n="about.sheet">بياناتي</h3>
+          <dl class="sheet" id="about-sheet"></dl>
+        </div>
+      </div>
+      <div class="focus" id="about-focus"></div>
+      <div class="timeline" id="about-timeline"></div>
+    </div>
+  </section>
+
+  <!-- ============ PROJECTS ============ -->
+  <section id="projects" class="section section--alt" aria-labelledby="projects-title">
+    <div class="container">
+      <div class="sec-head reveal"><span class="eyebrow" data-i18n="projects.index">02 — الأعمال</span><h2 id="projects-title" data-i18n="projects.title">مشاريع مختارة</h2><p data-i18n="projects.intro"></p></div>
+      <div class="projects" id="projects-grid"></div>
+    </div>
+  </section>
+
+  <!-- ============ GIS ============ -->
+  <section id="gis" class="section gis" aria-labelledby="gis-title">
+    <div class="container">
+      <div class="gis__layout">
+        <div>
+          <div class="sec-head reveal" style="margin-block-end:0"><span class="eyebrow" data-i18n="gis.index">03 — الخرائط الرقمية</span><h2 id="gis-title" data-i18n="gis.title"></h2><p data-i18n="gis.intro"></p></div>
+          <h3 class="sr-only" data-i18n="gis.domains">مجالات</h3>
+          <ul class="domains" id="gis-domains"></ul>
+        </div>
+        <figure class="map reveal" style="--d:1">
+          <canvas class="map__canvas" id="map-canvas" role="img" tabindex="0" data-i18n-attr="aria-label:gis.map.label" aria-label="خريطة تضاريس تفاعلية تركيبية"></canvas>
+          <div class="map__bar">
+            <div class="layers" role="group">
+              <button class="layer" type="button" data-layer="contours" aria-pressed="true"></button>
+              <button class="layer" type="button" data-layer="grid" aria-pressed="false"></button>
+              <button class="layer" type="button" data-layer="points" aria-pressed="false"></button>
+            </div>
+            <div class="map__read" id="map-read" aria-live="off"></div>
+          </div>
+          <figcaption class="map__note" data-i18n="gis.note"></figcaption>
+        </figure>
+      </div>
+      <div class="stackbox" id="gis-stack"></div>
+      <div class="path" id="gis-path"></div>
+    </div>
+  </section>
+
+  <!-- ============ ARSENAL ============ -->
+  <section id="arsenal" class="section" aria-labelledby="arsenal-title">
+    <div class="container">
+      <div class="sec-head reveal"><span class="eyebrow" data-i18n="arsenal.index">04 — المهارات</span><h2 id="arsenal-title" data-i18n="arsenal.title">العدّة التقنية</h2><p data-i18n="arsenal.intro"></p></div>
+      <div class="arsenal" id="arsenal-grid"></div>
+      <div class="legend" id="arsenal-legend"></div>
+    </div>
+  </section>
+
+  <!-- ============ CERTIFICATES ============ -->
+  <section id="certificates" class="section section--alt" aria-labelledby="certs-title">
+    <div class="container">
+      <div class="sec-head reveal"><span class="eyebrow" data-i18n="certs.index">05 — الإنجازات</span><h2 id="certs-title" data-i18n="certs.title">الشهادات</h2><p data-i18n="certs.intro"></p></div>
+      <div class="certs" id="certs-grid"></div>
+    </div>
+  </section>
+
+  <!-- ============ LAB ============ -->
+  <section id="lab" class="section" aria-labelledby="lab-title">
+    <div class="container">
+      <div class="sec-head reveal"><span class="eyebrow" data-i18n="lab.index">06 — المختبر</span><h2 id="lab-title" data-i18n="lab.title">مختبر التجارب</h2><p data-i18n="lab.intro"></p></div>
+      <div class="toolbar">
+        <div class="filters" id="lab-filters" role="group"></div>
+        <div class="search"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg><input id="lab-search" type="search" autocomplete="off"></div>
+        <span class="mono" id="lab-count" style="color:var(--text-faint);font-size:var(--fs-xs)" aria-hidden="true"></span>
+      </div>
+      <div class="lab" id="lab-grid" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <!-- ============ JOURNEY ============ -->
+  <section id="journey" class="section section--alt" aria-labelledby="journey-title">
+    <div class="container">
+      <div class="sec-head reveal"><span class="eyebrow" data-i18n="journey.index">07 — الرحلة</span><h2 id="journey-title" data-i18n="journey.title">من الطفولة إلى اليوم</h2><p data-i18n="journey.intro"></p></div>
+      <div class="toolbar"><div class="filters" id="gallery-filters" role="group"></div></div>
+      <div class="shots" id="gallery-grid"></div>
+      <div class="beyond">
+        <article class="panel reveal"><h3 class="panel__title" data-i18n="beyond.quran">رحلتي مع القرآن</h3><div id="qj" class="stack" style="--stack:var(--sp-4)"></div></article>
+        <article class="panel reveal" style="--d:1">
+          <h3 class="panel__title" data-i18n="beyond.faith">وقفة إيمانية</h3>
+          <div class="faith__tabs" id="faith-tabs" role="group"></div>
+          <p class="faith__text" id="faith-text"></p><p class="faith__src" id="faith-src"></p>
+          <div class="faith__nav">
+            <button class="icon-btn" id="faith-prev" type="button"><svg class="icon icon--chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
+            <span class="count" id="faith-count"></span>
+            <button class="icon-btn" id="faith-next" type="button"><svg class="icon icon--chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
+            <button class="icon-btn" id="faith-copy" type="button" style="margin-inline-start:auto"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg></button>
+          </div>
+        </article>
+        <article class="panel panel--wide reveal"><h3 class="panel__title" data-i18n="beyond.hobbies">خارج الكود</h3><ul class="hobbies" id="hobbies"></ul></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ AUDIO (only enabled if the mp3 files exist) ============ -->
+  <section id="audio" class="section" aria-labelledby="audio-title" hidden>
+    <div class="container">
+      <div class="sec-head"><span class="eyebrow" data-i18n="audio.index">08 — الصوتيات</span><h2 id="audio-title" data-i18n="audio.title">قرآن وأناشيد</h2><p data-i18n="audio.intro"></p></div>
+      <ul class="tracks" id="audio-list"></ul>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section id="contact" class="section contact grain" aria-labelledby="contact-title">
+    <div class="container">
+      <div class="sec-head reveal"><span class="eyebrow" data-i18n="contact.index">09 — تواصل</span><h2 class="contact__big" id="contact-title" data-i18n-html="contact.title"></h2><p data-i18n="contact.intro"></p></div>
+      <div class="contact__grid">
+        <div class="reveal"><a class="mail-link" id="contact-email" href="#"><span id="contact-email-text"></span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a></div>
+        <div class="contact__list reveal" id="contact-rows" style="--d:1"></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer__word" aria-hidden="true">Khalid Hisham<sup>®</sup></div>
+    <div class="footer__row"><nav class="footer__nav" id="footer-nav" data-i18n-attr="aria-label:footer.nav" aria-label="روابط التذييل"></nav></div>
+    <div class="footer__copy"><span data-i18n="footer.copy"></span><span data-i18n="footer.built"></span></div>
+  </div>
+</footer>
+
+<button class="to-top" id="to-top" type="button" data-i18n-attr="aria-label:top" aria-label="العودة للأعلى"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5"/><path d="m5 12 7-7 7 7"/></svg></button>
+
+<dialog class="dlg" id="case-dialog" aria-label="Project"></dialog>
+<dialog class="dlg dlg--light" id="lightbox"></dialog>
+<dialog class="dlg dlg--game" id="game-dialog"></dialog>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<noscript><p style="position:fixed;inset-block-end:0;inset-inline:0;padding:1rem;background:#c6ff3d;color:#000;text-align:center;z-index:999">يحتاج الموقع إلى JavaScript · This site needs JavaScript.</p></noscript>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
