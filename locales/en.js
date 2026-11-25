@@ -76,8 +76,9 @@ export default {
   'faith.prev': 'Previous', 'faith.next': 'Next', 'faith.copy': 'Copy text',
   'lb.prev': 'Previous', 'lb.next': 'Next', 'lb.close': 'Close', 'lb.dialog': 'Image viewer',
 
-  'audio.index': '08 — Audio', 'audio.title': 'Quran & Nasheeds',
-  'audio.intro': 'Listen with me — may it be a means to Paradise.',
+  'audio.index': '08 — Audio', 'audio.title': 'Audio',
+  'audio.intro': 'Quran recitations and nasheeds — listen with me, may it be a means to Paradise.',
+  'audio.quran': 'Quran recitations', 'audio.nasheed': 'Nasheeds',
   'audio.play': 'Play', 'audio.pause': 'Pause', 'audio.seek': 'Seek',
 
   'contact.index': '09 — Contact', 'contact.title': 'Let\'s build something <em>precise</em> together.',

@@ -8,7 +8,10 @@ import { nav as NAV } from '../../data/site.js';
 import { t, onLang } from '../core/i18n.js';
 import { icon } from './icons.js';
 
-let sections = [];              // [{id, el}]
+let sections = [];
+let addItem = () => {};
+/** Add a nav entry (before Contact) after init — used when the audio section is enabled. */
+export const addNavItem = (it) => addItem(it);              // [{id, el}]
 let active = null;
 
 export function initNav(extraItems = []) {
@@ -22,6 +25,7 @@ export function initNav(extraItems = []) {
     sections = items.map((it) => ({ id: it.id, el: document.getElementById(it.id) })).filter((s) => s.el);
     setActive(active, true);
   };
+  addItem = (it) => { if (items.some((x) => x.id === it.id)) return; const i = items.findIndex((x) => x.id === 'contact'); items.splice(i < 0 ? items.length : i, 0, it); build(); };
   onLang(build);
 
   /* ---- active section (scroll-spy) ---- */

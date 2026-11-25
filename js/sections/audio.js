@@ -29,9 +29,13 @@ export async function renderAudio() {
 
   const audio = new Audio(); audio.preload = 'none'; let current = null;
   const list = $('#audio-list');
+  const row = (x) => `<li class="track" data-id="${x.id}"><button class="track__play" type="button" aria-label="${t('audio.play')}">${icon('play')}</button>
+      <div class="track__info"><h4>${L(x.title)}</h4><input class="track__seek" type="range" min="0" max="100" value="0" step="0.1" aria-label="${t('audio.seek')}"></div><span class="track__time" dir="ltr">0:00</span></li>`;
   const paint = () => {
-    list.innerHTML = tracks.map((x) => `<li class="track" data-id="${x.id}"><button class="track__play" type="button" aria-label="${t('audio.play')}">${icon('play')}</button>
-      <div class="track__info"><h3>${L(x.title)}</h3><input class="track__seek" type="range" min="0" max="100" value="0" step="0.1" aria-label="${t('audio.seek')}"></div><span class="track__time" dir="ltr">0:00</span></li>`).join('');
+    list.innerHTML = ['quran', 'nasheed'].map((k) => {
+      const g = tracks.filter((x) => x.kind === k); if (!g.length) return '';
+      return `<li class="track-group"><h3 class="track-group__title">${icon(k === 'quran' ? 'book' : 'volume')}${t('audio.' + k)}<small class="mono">${String(g.length).padStart(2, '0')}</small></h3><ul class="tracks">${g.map(row).join('')}</ul></li>`;
+    }).join('');
   };
   list.addEventListener('click', (e) => {
     const row = e.target.closest('.track'); if (!row || !e.target.closest('.track__play')) return;
@@ -40,12 +44,12 @@ export async function renderAudio() {
     current = tr.id; audio.src = tr.src; audio.play().catch(() => {});
   });
   list.addEventListener('input', (e) => { if (e.target.classList.contains('track__seek') && audio.duration) audio.currentTime = (e.target.value / 100) * audio.duration; });
-  const row = () => list.querySelector(`.track[data-id="${current}"]`);
+  const curRow = () => list.querySelector(`.track[data-id="${current}"]`);
   const sync = () => {
     list.querySelectorAll('.track').forEach((r) => { const on = r.dataset.id === current && !audio.paused; r.classList.toggle('is-playing', on); r.querySelector('.track__play').innerHTML = icon(on ? 'pause' : 'play'); r.querySelector('.track__play').setAttribute('aria-label', t(on ? 'audio.pause' : 'audio.play')); });
   };
   audio.addEventListener('play', sync); audio.addEventListener('pause', sync); audio.addEventListener('ended', sync);
-  audio.addEventListener('timeupdate', () => { const r = row(); if (!r) return; r.querySelector('.track__seek').value = audio.duration ? (audio.currentTime / audio.duration) * 100 : 0; r.querySelector('.track__time').textContent = `${fmt(audio.currentTime)} / ${fmt(audio.duration)}`; });
+  audio.addEventListener('timeupdate', () => { const r = curRow(); if (!r) return; r.querySelector('.track__seek').value = audio.duration ? (audio.currentTime / audio.duration) * 100 : 0; r.querySelector('.track__time').textContent = `${fmt(audio.currentTime)} / ${fmt(audio.duration)}`; });
   audio.addEventListener('error', () => { /* a broken file never breaks the page */ });
   onLang(() => { const keep = current; paint(); current = keep; sync(); });
   sec.hidden = false;

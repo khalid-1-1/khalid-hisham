@@ -76,8 +76,9 @@ export default {
   'faith.prev': 'السابق', 'faith.next': 'التالي', 'faith.copy': 'نسخ النص',
   'lb.prev': 'السابق', 'lb.next': 'التالي', 'lb.close': 'إغلاق', 'lb.dialog': 'عارض الصور',
 
-  'audio.index': '08 — الصوتيات', 'audio.title': 'قرآن وأناشيد',
-  'audio.intro': 'استمع معي — لعل هذا يكون من أسباب دخول الجنة.',
+  'audio.index': '08 — الصوتيات', 'audio.title': 'الصوتيات',
+  'audio.intro': 'تلاوات قرآنية وأناشيد — استمع معي، لعل هذا يكون من أسباب دخول الجنة.',
+  'audio.quran': 'تلاوات قرآنية', 'audio.nasheed': 'أناشيد',
   'audio.play': 'تشغيل', 'audio.pause': 'إيقاف مؤقت', 'audio.seek': 'موضع التشغيل',
 
   'contact.index': '09 — تواصل', 'contact.title': 'لنبنِ شيئاً <em>متقناً</em> معاً.',

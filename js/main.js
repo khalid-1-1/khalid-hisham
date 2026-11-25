@@ -1,7 +1,7 @@
 /** Entry point — boots every module. Each section module renders itself from /data and re-renders on language change. */
 import { initI18n } from './core/i18n.js';
 import { initTheme } from './core/theme.js';
-import { initNav } from './ui/nav.js';
+import { initNav, addNavItem } from './ui/nav.js';
 import { initLoader, initProgress, initSpotlight, initHero, observeReveals } from './ui/effects.js';
 import { renderHero } from './sections/hero.js';
 import { renderAbout } from './sections/about.js';
@@ -31,4 +31,4 @@ safe('nav', () => initNav());
 safe('effects', () => { initProgress(); initSpotlight(); initHero(); observeReveals(); });
 
 // Audio is optional: files aren't shipped with the repo. Never blocks the page.
-renderAudio().catch(() => false).then((has) => { safe('contact', () => renderContact(has)); observeReveals(); });
+renderAudio().catch(() => false).then((has) => { if (has) addNavItem({ id: 'audio' }); safe('contact', () => renderContact(has)); observeReveals(); });

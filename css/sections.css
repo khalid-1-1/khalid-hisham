@@ -327,3 +327,10 @@ dialog.dlg--light { width: min(72rem, 100vw - 1rem); background: var(--bg); }
 /* touch-target hardening */
 .layer { min-height: 2.75rem; }
 .lab-card__credit { display: inline-block; padding-block: 0.6rem; width: fit-content; }
+
+/* audio groups */
+#audio-list { display: grid; gap: var(--sp-10); }
+.track-group__title { display: flex; align-items: center; gap: var(--sp-3); margin-block-end: var(--sp-4); font-family: var(--font-display); font-size: var(--fs-lg); }
+.track-group__title .icon { color: var(--accent-text); }
+.track-group__title small { color: var(--text-faint); font-size: var(--fs-xs); }
+.track__info h4 { font-family: var(--font-display); font-size: var(--fs-base); font-weight: 600; }
