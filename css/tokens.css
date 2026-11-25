@@ -1,0 +1,157 @@
+/* ==========================================================================
+   KHALID HISHAM® — Design Tokens  (REVOLUTION 2026)
+   Single source of truth for colour, type, spacing, radius, shadow, motion
+   and breakpoints. Every other stylesheet consumes these variables only.
+   ========================================================================== */
+
+:root {
+  /* ---------- Colour primitives ---------- */
+  --c-charcoal-950: #0a0b0c;
+  --c-charcoal-900: #0e1011;   /* Deep Charcoal  */
+  --c-graphite-850: #14171a;   /* Graphite Black */
+  --c-graphite-800: #1a1e21;
+  --c-graphite-700: #23282c;
+  --c-offwhite-100: #ecebe3;   /* Soft Off-white */
+  --c-offwhite-300: #a6a99f;
+  --c-offwhite-500: #6f736b;
+  --c-lime-400:     #c6ff3d;   /* Electric Lime  */
+  --c-lime-600:     #4a6d00;   /* lime for text on light surfaces (AA) */
+  --c-blue-300:     #7fb0ff;   /* Technical blue (limited use) */
+  --c-blue-600:     #2c57c9;
+
+  /* ---------- Typography ---------- */
+  --font-latin-display: "Space Grotesk", "Helvetica Neue", Arial, sans-serif;
+  --font-latin-body:    "Inter", "Space Grotesk", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-arabic:        "IBM Plex Sans Arabic", "Segoe UI", Tahoma, "Noto Naskh Arabic", system-ui, sans-serif;
+  --font-quran:         "Amiri Quran", "Amiri", "Traditional Arabic", serif;
+  --font-mono:          "JetBrains Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+
+  --font-display: var(--font-latin-display);
+  --font-body:    var(--font-latin-body);
+
+  /* fluid type scale (min, preferred, max) */
+  --fs-2xs:  0.6875rem;                                     /* 11 */
+  --fs-xs:   0.75rem;                                       /* 12 */
+  --fs-sm:   0.875rem;                                      /* 14 */
+  --fs-base: clamp(1rem, 0.96rem + 0.18vw, 1.0625rem);      /* 16–17 */
+  --fs-md:   clamp(1.125rem, 1.05rem + 0.35vw, 1.3125rem);  /* 18–21 */
+  --fs-lg:   clamp(1.375rem, 1.2rem + 0.8vw, 1.875rem);     /* 22–30 */
+  --fs-xl:   clamp(1.75rem, 1.4rem + 1.6vw, 2.75rem);       /* 28–44 */
+  --fs-2xl:  clamp(2.25rem, 1.5rem + 3.4vw, 4.5rem);        /* 36–72 */
+  --fs-hero: clamp(3.5rem, 1.2rem + 12.5vw, 11.5rem);       /* 56–184 */
+
+  --lh-tight: 0.92;
+  --lh-snug:  1.15;
+  --lh-body:  1.65;
+
+  /* ---------- Spacing (4px base) ---------- */
+  --sp-1: 0.25rem;  --sp-2: 0.5rem;   --sp-3: 0.75rem;  --sp-4: 1rem;
+  --sp-5: 1.25rem;  --sp-6: 1.5rem;   --sp-8: 2rem;     --sp-10: 2.5rem;
+  --sp-12: 3rem;    --sp-16: 4rem;    --sp-20: 5rem;    --sp-24: 6rem;
+  --sp-32: 8rem;
+  --section-y: clamp(5rem, 9vw, 9rem);
+  --gutter: clamp(1.125rem, 4vw, 3rem);
+  --container: 80rem;           /* 1280 */
+  --container-narrow: 56rem;
+
+  /* ---------- Radius ---------- */
+  --r-xs: 4px;  --r-sm: 8px;  --r-md: 14px;  --r-lg: 22px;  --r-pill: 999px;
+
+  /* ---------- Motion ---------- */
+  --ease-out:   cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-inout: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-fast: 160ms;  --dur-base: 320ms;  --dur-slow: 700ms;  --dur-hero: 1100ms;
+
+  /* ---------- Layers ---------- */
+  --z-base: 1; --z-nav: 50; --z-drawer: 60; --z-modal: 80; --z-toast: 90; --z-loader: 100;
+}
+
+/* ==========================================================================
+   Theme: DARK (default)
+   ========================================================================== */
+:root,
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg:         var(--c-charcoal-900);
+  --bg-2:       var(--c-graphite-850);
+  --surface:    var(--c-graphite-800);
+  --surface-2:  var(--c-graphite-700);
+  --line:       rgba(236, 235, 227, 0.10);
+  --line-2:     rgba(236, 235, 227, 0.20);
+  --text:       var(--c-offwhite-100);
+  --text-dim:   var(--c-offwhite-300);
+  --text-faint: var(--c-offwhite-500);
+
+  --accent:       var(--c-lime-400);
+  --accent-ink:   #0b0d06;                  /* text on accent fill */
+  --accent-text:  var(--c-lime-400);        /* accent used as text/lines */
+  --accent-soft:  rgba(198, 255, 61, 0.10);
+  --accent-line:  rgba(198, 255, 61, 0.35);
+  --tech:         var(--c-blue-300);
+  --tech-soft:    rgba(127, 176, 255, 0.12);
+
+  --nav-bg:       rgba(14, 16, 17, 0.72);
+  --glass:        rgba(26, 30, 33, 0.62);
+  --contour:      198, 255, 61;             /* rgb triplet for canvas lines */
+  --contour-alpha: 0.22;
+  --grid-line:    rgba(236, 235, 227, 0.055);
+  --noise-opacity: 0.05;
+
+  --shadow-1: 0 1px 0 rgba(255,255,255,0.04) inset, 0 8px 24px rgba(0,0,0,0.35);
+  --shadow-2: 0 1px 0 rgba(255,255,255,0.05) inset, 0 24px 60px rgba(0,0,0,0.5);
+  --shadow-glow: 0 0 0 1px var(--accent-line), 0 10px 40px rgba(198,255,61,0.12);
+}
+
+/* ==========================================================================
+   Theme: LIGHT — an independent palette (warm paper + ink), not an inversion
+   ========================================================================== */
+:root[data-theme="light"] {
+  color-scheme: light;
+  --bg:         #f1f0e8;
+  --bg-2:       #e8e7dd;
+  --surface:    #faf9f3;
+  --surface-2:  #ffffff;
+  --line:       rgba(20, 22, 15, 0.12);
+  --line-2:     rgba(20, 22, 15, 0.24);
+  --text:       #14160f;
+  --text-dim:   #4a4e43;
+  --text-faint: #7a7e71;
+
+  --accent:       #bff52a;                  /* lime fill stays vivid */
+  --accent-ink:   #11140a;
+  --accent-text:  var(--c-lime-600);        /* darker olive for readable text */
+  --accent-soft:  rgba(120, 170, 0, 0.12);
+  --accent-line:  rgba(74, 109, 0, 0.45);
+  --tech:         var(--c-blue-600);
+  --tech-soft:    rgba(44, 87, 201, 0.09);
+
+  --nav-bg:       rgba(241, 240, 232, 0.78);
+  --glass:        rgba(250, 249, 243, 0.7);
+  --contour:      74, 109, 0;
+  --contour-alpha: 0.26;
+  --grid-line:    rgba(20, 22, 15, 0.06);
+  --noise-opacity: 0.035;
+
+  --shadow-1: 0 1px 0 rgba(255,255,255,0.8) inset, 0 6px 20px rgba(40,44,20,0.08);
+  --shadow-2: 0 1px 0 rgba(255,255,255,0.9) inset, 0 24px 60px rgba(40,44,20,0.16);
+  --shadow-glow: 0 0 0 1px var(--accent-line), 0 10px 30px rgba(120,170,0,0.16);
+}
+
+/* ==========================================================================
+   Language-driven typography (RTL ⇄ LTR)
+   ========================================================================== */
+:root[lang="ar"] {
+  --font-display: var(--font-arabic);
+  --font-body:    var(--font-arabic);
+  --lh-tight: 1.05;       /* Arabic needs more vertical room */
+  --lh-snug:  1.3;
+  --lh-body:  1.85;
+}
+
+/* ==========================================================================
+   Breakpoints (documented; CSS can't use vars in @media):
+     --bp-sm  480px   small phones → phones
+     --bp-md  720px   phones → tablets
+     --bp-lg  960px   tablets → laptops
+     --bp-xl 1200px   laptops → desktops
+   ========================================================================== */
