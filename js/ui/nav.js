@@ -89,10 +89,16 @@ export function initNav(extraItems = []) {
      (lazy images / reveal transforms can shift layout while a smooth scroll is running). */
   const offsetTop = () => parseFloat(getComputedStyle(document.documentElement).scrollPaddingTop) || 0;
   const landing = (el) => Math.max(0, Math.round(el.getBoundingClientRect().top + window.scrollY - offsetTop()));
+  let navToken = 0;
+  let fixTimers = [];
+  const cancelFix = () => { fixTimers.forEach(clearTimeout); fixTimers = []; };
+  // Any user scroll input cancels the landing correction, so it never pulls you back.
+  ['wheel', 'touchstart', 'pointerdown', 'keydown'].forEach((ev) => window.addEventListener(ev, cancelFix, { passive: true }));
   function goTo(target) {
+    cancelFix();
     const smooth = !prefersReducedMotion();
     window.scrollTo({ top: landing(target), behavior: smooth ? 'smooth' : 'auto' });
-    [900, 1800].forEach((ms) => setTimeout(() => {
+    fixTimers = [900, 1800].map((ms) => setTimeout(() => {
       if (Math.abs(target.getBoundingClientRect().top - offsetTop()) > 24) window.scrollTo({ top: landing(target), behavior: 'auto' });
     }, ms));
   }
