@@ -49,6 +49,18 @@ export const games = [
     comingSoon: false
   },
   {
+    id: 'chess', icon: 'chess',
+    title: { ar: 'شطرنج ألترا', en: 'Chess Ultra' },
+    description: {
+      ar: 'شطرنج كامل ضد بوت بأربع مستويات من 800 لحد 2000 ELO، مع تلميحات وتراجع عن الحركة ومراجعة الحركات بعد اللعب، ونسخ PGN وFEN.',
+      en: 'Full chess against a bot with four levels from 800 to 2000 ELO, plus hints, undo, post-game move review, and PGN / FEN export.'
+    },
+    controls: { ar: 'التحكم: بالماوس أو باللمس', en: 'Controls: mouse or touch' },
+    technologies: ['JavaScript', 'Web Workers', 'Web Audio'],
+    url: 'games/chess.html',
+    comingSoon: false
+  },
+  {
     id: 'xo-game', icon: 'hash',
     title: { ar: 'إكس أو', en: 'Tic-Tac-Toe (XO)' },
     description: {
