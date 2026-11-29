@@ -1,8 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://khalid-1-1.github.io/khalid-hisham/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
-  </url>
+  <url><loc>https://khalid-1-1.github.io/khalid-hisham/</loc><lastmod>2026-11-25</lastmod><changefreq>monthly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://khalid-1-1.github.io/khalid-hisham/games/road-rush.html</loc><priority>0.5</priority></url>
+  <url><loc>https://khalid-1-1.github.io/khalid-hisham/games/3D-Racing.html</loc><priority>0.5</priority></url>
+  <url><loc>https://khalid-1-1.github.io/khalid-hisham/games/memory-game.html</loc><priority>0.5</priority></url>
+  <url><loc>https://khalid-1-1.github.io/khalid-hisham/games/space-defender.html</loc><priority>0.5</priority></url>
+  <url><loc>https://khalid-1-1.github.io/khalid-hisham/games/chess.html</loc><priority>0.5</priority></url>
+  <url><loc>https://khalid-1-1.github.io/khalid-hisham/games/xo-game.html</loc><priority>0.5</priority></url>
+  <url><loc>https://khalid-1-1.github.io/khalid-hisham/tools/Arabic-Toolkit.html</loc><priority>0.5</priority></url>
+  <url><loc>https://khalid-1-1.github.io/khalid-hisham/tools/color-generator.html</loc><priority>0.5</priority></url>
+  <url><loc>https://khalid-1-1.github.io/khalid-hisham/tools/pomodoro.html</loc><priority>0.5</priority></url>
+  <url><loc>https://khalid-1-1.github.io/khalid-hisham/tools/qr-generator.html</loc><priority>0.5</priority></url>
 </urlset>
