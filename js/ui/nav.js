@@ -68,13 +68,13 @@ export function initNav(extraItems = []) {
     menuBtn.innerHTML = icon(open ? 'close' : 'menu');
     if (open) { main.setAttribute('inert', ''); header.classList.remove('is-hidden'); } else main.removeAttribute('inert');
     drawer.toggleAttribute('inert', !open);
-    if (open) $('.drawer__link', drawer)?.focus(); else menuBtn.focus({ preventScroll: true });
+    if (open) $('.drawer__link', drawer)?.focus({ preventScroll: true });
   }
   drawer.setAttribute('inert', '');
   menuBtn.addEventListener('click', () => setDrawer(!drawer.classList.contains('is-open')));
   document.addEventListener('keydown', (e) => {
     if (!drawer.classList.contains('is-open')) return;
-    if (e.key === 'Escape') setDrawer(false);
+    if (e.key === 'Escape') { setDrawer(false); menuBtn.focus({ preventScroll: true }); }
     if (e.key === 'Tab') { // simple focus trap between menu button, drawer links & tools
       const f = [$('#lang-toggle'), $('#theme-toggle'), menuBtn, ...$$('.drawer__link', drawer)]; const i = f.indexOf(document.activeElement);
       if (e.shiftKey && i <= 0) { e.preventDefault(); f[f.length - 1].focus(); } else if (!e.shiftKey && i === f.length - 1) { e.preventDefault(); f[0].focus(); }
@@ -83,16 +83,31 @@ export function initNav(extraItems = []) {
   window.matchMedia('(min-width: 1100px)').addEventListener('change', (e) => { if (e.matches && drawer.classList.contains('is-open')) setDrawer(false); });
   document.addEventListener('khalid:langchange', () => menuBtn.setAttribute('aria-label', t(drawer.classList.contains('is-open') ? 'nav.menu.close' : 'nav.menu')));
 
-  /* ---- smooth in-page anchors (native smooth-scroll; also close drawer; update hash w/o jump) ---- */
+  /* ---- in-page anchors ----
+     Robust against mobile quirks: the drawer is closed (scroll-lock released) FIRST, the scroll starts on the
+     next tick from computed coordinates, and the landing position is verified and corrected afterwards
+     (lazy images / reveal transforms can shift layout while a smooth scroll is running). */
+  const offsetTop = () => parseFloat(getComputedStyle(document.documentElement).scrollPaddingTop) || 0;
+  const landing = (el) => Math.max(0, Math.round(el.getBoundingClientRect().top + window.scrollY - offsetTop()));
+  function goTo(target) {
+    const smooth = !prefersReducedMotion();
+    window.scrollTo({ top: landing(target), behavior: smooth ? 'smooth' : 'auto' });
+    [900, 1800].forEach((ms) => setTimeout(() => {
+      if (Math.abs(target.getBoundingClientRect().top - offsetTop()) > 24) window.scrollTo({ top: landing(target), behavior: 'auto' });
+    }, ms));
+  }
   document.addEventListener('click', (e) => {
     const a = e.target.closest('a[href^="#"]'); if (!a) return;
     const id = a.getAttribute('href').slice(1); const target = id ? document.getElementById(id) : null;
     if (id && !target) return;
     e.preventDefault();
-    if (drawer.classList.contains('is-open')) setDrawer(false);
-    (target || document.body).scrollIntoView({ behavior: prefersReducedMotion() ? 'auto' : 'smooth', block: 'start' });
-    if (id) history.pushState(null, '', '#' + id);
-    if (target) { target.setAttribute('tabindex', '-1'); setTimeout(() => target.focus({ preventScroll: true }), 400); }
+    const wasOpen = drawer.classList.contains('is-open');
+    if (wasOpen) setDrawer(false);
+    setTimeout(() => {
+      if (target) goTo(target); else window.scrollTo({ top: 0, behavior: prefersReducedMotion() ? 'auto' : 'smooth' });
+      if (id) history.pushState(null, '', '#' + id);
+      if (target) { target.setAttribute('tabindex', '-1'); setTimeout(() => target.focus({ preventScroll: true }), 500); }
+    }, wasOpen ? 80 : 0);
   });
 
   menuBtn.innerHTML = icon('menu');
