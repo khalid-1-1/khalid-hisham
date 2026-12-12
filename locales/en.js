@@ -61,12 +61,12 @@ export default {
   'certs.open': 'Enlarge certificate', 'certs.none': 'No certificates yet.',
 
   'lab.index': '06 — Lab', 'lab.title': 'Interactive Lab',
-  'lab.intro': 'Small games and tools that run right in the browser — no download. Some I built myself, some are built on code from the ARAB WEB platform, and every card says which.',
+  'lab.intro': 'Small games and tools that run right in the browser — no download. Filter by kind, or search by name.',
   'lab.filter.all': 'All', 'lab.filter.game': 'Games', 'lab.filter.tool': 'Tools',
   'lab.search': 'Search the lab…', 'lab.search.label': 'Search',
   'lab.kind.game': 'Game', 'lab.kind.tool': 'Tool',
   'lab.open': 'Open here', 'lab.play': 'Play now', 'lab.newtab': 'Own page', 'lab.soon': 'Coming soon',
-  'lab.empty': 'No matching experiments.', 'lab.credit': 'Base code from the ARAB WEB platform',
+  'lab.empty': 'No matching experiments.',
   'lab.close': 'Close', 'lab.dialog': 'Experiment window',
 
   'journey.index': '07 — Journey', 'journey.title': 'From childhood to today',

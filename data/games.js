@@ -17,23 +17,6 @@ export const games = [
     },
     technologies: ['Three.js', 'JavaScript', 'WebGL'],
     url: 'games/road-rush.html',
-    credit: 'https://arab-web.vercel.app',
-    comingSoon: false
-  },
-  {
-    id: 'racing-3d', icon: 'flag',
-    title: { ar: 'سباق ثلاثي الأبعاد', en: 'Racing 3D' },
-    description: {
-      ar: 'لعبة سباق سيارات ثلاثية الأبعاد لا نهاية لها على الطريق السريع. غيّر المسارات وتفادَ السيارات واجمع النيترو والعملات لكسر أعلى رقم قياسي لك.',
-      en: 'A 3D endless highway racing game. Switch lanes, dodge traffic, collect nitro and coins, and try to beat your highest score.'
-    },
-    controls: {
-      ar: 'التحكم: مفاتيح A / D أو الأسهم، و Space للفرامل. تدعم أيضاً أزرار الشاشة وإيماءات السحب على الهاتف.',
-      en: 'Controls: A / D or arrow keys, Space to brake; on-screen buttons and swipe gestures on mobile'
-    },
-    technologies: ['Three.js', 'JavaScript', 'WebGL'],
-    url: 'games/3D-Racing.html',
-    credit: 'https://arab-web.vercel.app',
     comingSoon: false
   },
   {

@@ -61,12 +61,12 @@ export default {
   'certs.open': 'تكبير الشهادة', 'certs.none': 'لا توجد شهادات حالياً.',
 
   'lab.index': '06 — المختبر', 'lab.title': 'مختبر التجارب',
-  'lab.intro': 'ألعاب وأدوات صغيرة تعمل مباشرة في المتصفح من غير تحميل. بعضها من صنعي، وبعضها مبني على كود من منصة ARAB WEB — وكل بطاقة توضّح مصدرها.',
+  'lab.intro': 'ألعاب وأدوات صغيرة تعمل مباشرة في المتصفح من غير تحميل. رشّحها حسب النوع أو ابحث فيها بالاسم.',
   'lab.filter.all': 'الكل', 'lab.filter.game': 'ألعاب', 'lab.filter.tool': 'أدوات',
   'lab.search': 'ابحث في المختبر…', 'lab.search.label': 'بحث',
   'lab.kind.game': 'لعبة', 'lab.kind.tool': 'أداة',
   'lab.open': 'افتح هنا', 'lab.play': 'العب الآن', 'lab.newtab': 'صفحة مستقلة', 'lab.soon': 'قريباً',
-  'lab.empty': 'لا نتائج مطابقة.', 'lab.credit': 'الكود الأساسي من منصة ARAB WEB',
+  'lab.empty': 'لا نتائج مطابقة.',
   'lab.close': 'إغلاق', 'lab.dialog': 'نافذة التجربة',
 
   'journey.index': '07 — الرحلة', 'journey.title': 'من الطفولة إلى اليوم',
