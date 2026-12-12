@@ -9,7 +9,7 @@ export function renderContact(hasAudio) {
   if (copyBtn) { copyBtn.dataset.copy = site.email; copyBtn.setAttribute('aria-label', t('contact.copy')); }
   onLang(() => {
     $('#contact-rows').innerHTML = `
-      ${site.phones.map((p) => `<div class="contact__row"><span class="k">${t('contact.phone')}</span><span class="v"><a href="tel:+2${p}">${p}</a><button class="icon-btn" type="button" data-copy="${p}" aria-label="${t('contact.copy')}">${icon('copy')}</button></span></div>`).join('')}
+      ${site.phones.map((p) => `<div class="contact__row"><span class="k">${t('contact.phone')}</span><span class="v"><a href="tel:+2${p}">${p}</a></span><button class="icon-btn" type="button" data-copy="${p}" aria-label="${t('contact.copy')}">${icon('copy')}</button></div>`).join('')}
       <div class="contact__row"><span class="k">${t('contact.social')}</span><span class="socials">${socials.filter((s) => s.id !== 'email').map((s) => `<a class="icon-btn" href="${s.href}" target="_blank" rel="noopener noreferrer" aria-label="${s.label}" title="${s.label}">${icon(s.icon)}</a>`).join('')}</span></div>`;
     // page order: … 07 journey, 08 audio (when enabled), 09 contact
     const ordered = [...nav];
