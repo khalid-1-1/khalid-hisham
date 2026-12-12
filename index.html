@@ -94,7 +94,7 @@
     <div class="container hero__inner">
       <div class="hero__main">
         <p class="hero__role eyebrow"><span data-i18n="hero.role">معماري رقمي · تقني مبدع</span></p>
-        <h1 class="hero__name" id="hero-title" data-i18n-html="hero.name"><span class="line"><span>خالد</span></span><span class="line"><span>هشام<sup>®</sup></span></span></h1>
+        <h1 class="hero__name" id="hero-title" data-i18n-html="hero.name"><span class="line"><span>خالد</span></span><span class="line"><span>هشام</span></span></h1>
         <p class="hero__lede" data-i18n-html="hero.lede">أبني <b>برمجيات وأنظمة أتمتة وأدوات وتجارب تفاعلية</b> على الويب، وأدرس <b>المساحة والخرائط الرقمية</b> بجامعة بنها لأربط الكود بالمكان والبيانات الجغرافية.</p>
         <div class="hero__actions">
           <a class="btn btn--primary" href="#projects"><span data-i18n="hero.cta.work">استكشف الأعمال</span><span id="hero-arrow-cta"></span></a>
@@ -104,15 +104,15 @@
       </div>
       <div class="hero__bottom">
         <div class="hud" aria-hidden="true">
-          <span><i>▸</i> <span data-i18n="hud.location">LOC</span> <b id="hud-loc"></b></span>
-          <span class="hide-sm"><span data-i18n="hud.time">CAIRO</span> <b id="hud-time">--:--:--</b></span>
-          <span class="hide-sm"><span data-i18n="hud.cursor">CURSOR</span> <b id="hud-cursor">0000 · 0000</b></span>
-          <span><span data-i18n="hud.scroll">SCROLL</span> <b id="hud-scroll">000%</b></span>
+          <span><i>▸</i> <bdi><span data-i18n="hud.location">LOC</span></bdi> <b id="hud-loc" dir="ltr"></b></span>
+          <span class="hide-sm"><bdi><span data-i18n="hud.time">CAIRO</span></bdi> <b id="hud-time" dir="ltr">--:--:--</b></span>
+          <span class="hide-sm"><bdi><span data-i18n="hud.cursor">CURSOR</span></bdi> <b id="hud-cursor" dir="ltr">0000 · 0000</b></span>
+          <span><bdi><span data-i18n="hud.scroll">SCROLL</span></bdi> <b id="hud-scroll" dir="ltr">000%</b></span>
         </div>
         <a class="hero__scroll" href="#about"><span class="ln" aria-hidden="true"></span><span data-i18n="hero.scroll">مرّر للأسفل</span></a>
       </div>
-      <figure class="hero__card frame" aria-hidden="true">
-        <img src="images/khalid-avatar.jpg" alt="" width="700" height="700" fetchpriority="low" decoding="async">
+      <figure class="hero__card frame">
+        <img src="images/khalid-avatar.jpg" alt="صورة شخصية لخالد هشام" width="700" height="700" fetchpriority="low" decoding="async" data-i18n-attr="alt:hero.portrait.alt">
         <figcaption><span>KH—2026</span><span>BENHA UNIV.</span></figcaption>
       </figure>
     </div>
@@ -243,7 +243,7 @@
     <div class="container">
       <div class="sec-head reveal"><span class="eyebrow" data-i18n="contact.index">09 — تواصل</span><h2 class="contact__big" id="contact-title" data-i18n-html="contact.title"></h2><p data-i18n="contact.intro"></p></div>
       <div class="contact__grid">
-        <div class="reveal"><a class="mail-link" id="contact-email" href="#"><span id="contact-email-text"></span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a></div>
+        <div class="reveal"><div class="mail-line"><a class="mail-link" id="contact-email" href="#"><span class="mail-link__text" id="contact-email-text" dir="ltr"></span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a><button class="icon-btn" id="contact-email-copy" type="button" aria-label="نسخ"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg></button></div></div>
         <div class="contact__list reveal" id="contact-rows" style="--d:1"></div>
       </div>
     </div>

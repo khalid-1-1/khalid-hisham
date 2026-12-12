@@ -13,11 +13,12 @@ export default {
   'theme.switch': 'تبديل الوضع الداكن / النهاري',
 
   'hero.role': 'معماري رقمي · تقني مبدع',
-  'hero.name': '<span class="line"><span>خالد</span></span><span class="line"><span>هشام<sup>®</sup></span></span>',
+  'hero.name': '<span class="line"><span>خالد</span></span><span class="line"><span>هشام</span></span>',
   'hero.lede': 'أبني <b>برمجيات وأنظمة أتمتة وأدوات وتجارب تفاعلية</b> على الويب، وأدرس <b>المساحة والخرائط الرقمية</b> بجامعة بنها لأربط الكود بالمكان والبيانات الجغرافية.',
   'hero.cta.work': 'استكشف الأعمال', 'hero.cta.contact': 'تواصل معي',
   'hero.scroll': 'مرّر للأسفل',
   'hero.card': 'خالد هشام · جامعة بنها',
+  'hero.portrait.alt': 'صورة شخصية لخالد هشام',
   'hud.location': 'الموقع', 'hud.time': 'القاهرة', 'hud.cursor': 'المؤشر', 'hud.scroll': 'التمرير',
 
   'about.index': '01 — نبذة', 'about.title': 'أتعلّم بالبناء.',
@@ -60,12 +61,12 @@ export default {
   'certs.open': 'تكبير الشهادة', 'certs.none': 'لا توجد شهادات حالياً.',
 
   'lab.index': '06 — المختبر', 'lab.title': 'مختبر التجارب',
-  'lab.intro': 'ألعاب وأدوات صغيرة صنعتها بنفسي. تعمل مباشرة في المتصفح من غير تحميل.',
+  'lab.intro': 'ألعاب وأدوات صغيرة تعمل مباشرة في المتصفح من غير تحميل. بعضها من صنعي، وبعضها مبني على كود من منصة ARAB WEB — وكل بطاقة توضّح مصدرها.',
   'lab.filter.all': 'الكل', 'lab.filter.game': 'ألعاب', 'lab.filter.tool': 'أدوات',
   'lab.search': 'ابحث في المختبر…', 'lab.search.label': 'بحث',
   'lab.kind.game': 'لعبة', 'lab.kind.tool': 'أداة',
   'lab.open': 'افتح هنا', 'lab.play': 'العب الآن', 'lab.newtab': 'صفحة مستقلة', 'lab.soon': 'قريباً',
-  'lab.empty': 'لا نتائج مطابقة.', 'lab.credit': 'الكود من منصة ARAB WEB',
+  'lab.empty': 'لا نتائج مطابقة.', 'lab.credit': 'الكود الأساسي من منصة ARAB WEB',
   'lab.close': 'إغلاق', 'lab.dialog': 'نافذة التجربة',
 
   'journey.index': '07 — الرحلة', 'journey.title': 'من الطفولة إلى اليوم',

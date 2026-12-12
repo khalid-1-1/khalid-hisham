@@ -147,6 +147,14 @@ dialog.dlg[open] { animation: dlg-in var(--dur-base) var(--ease-out); display: f
 }
 .search input::placeholder { color: var(--text-faint); }
 .search input:focus-visible { outline: none; border-color: var(--accent-text); box-shadow: 0 0 0 3px var(--accent-soft); }
+/* Phones: filters on their own row, then the search field shares a row with the
+   result counter so the field stops collapsing and the counter is never orphaned. */
+@media (max-width: 560px) {
+  .toolbar { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: var(--sp-3); align-items: center; }
+  .toolbar .filters { grid-column: 1; grid-row: 1; }
+  .toolbar #lab-count { grid-column: 2; grid-row: 1; justify-self: end; white-space: nowrap; }
+  .toolbar .search { grid-column: 1 / -1; grid-row: 2; max-width: none; min-width: 0; }
+}
 
 /* spotlight hover used by cards */
 .spot { position: relative; isolation: isolate; }

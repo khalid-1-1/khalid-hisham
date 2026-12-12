@@ -54,7 +54,7 @@ button { background: none; border: 0; padding: 0; cursor: pointer; }
 .stack > * + * { margin-block-start: var(--stack, var(--sp-4)); }
 
 /* Section header: index + title + intro */
-.sec-head { display: grid; gap: var(--sp-5); margin-block-end: clamp(2.5rem, 5vw, 4.5rem); max-width: 60rem; }
+.sec-head { display: grid; gap: var(--sp-5); margin-block-end: clamp(1.75rem, 5vw, 4.5rem); max-width: 60rem; }
 .sec-head h2 {
   font-family: var(--font-display); font-weight: 700; font-size: var(--fs-2xl);
   line-height: var(--lh-snug); letter-spacing: -0.03em; text-wrap: balance;

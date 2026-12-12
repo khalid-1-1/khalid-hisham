@@ -39,8 +39,13 @@ export const socials = [
 
 /** Scrolling strip under the hero */
 export const disciplines = [
-  'Software Development', 'Web Development', 'Automation & Bots', 'Digital Tools',
-  'GIS & Digital Mapping', 'Interactive Experiences', 'Creative Technology'
+  { ar: 'تطوير البرمجيات', en: 'Software Development' },
+  { ar: 'تطوير الويب', en: 'Web Development' },
+  { ar: 'الأتمتة والبوتات', en: 'Automation & Bots' },
+  { ar: 'أدوات رقمية', en: 'Digital Tools' },
+  { ar: 'GIS والخرائط الرقمية', en: 'GIS & Digital Mapping' },
+  { ar: 'تجارب تفاعلية', en: 'Interactive Experiences' },
+  { ar: 'تقنية إبداعية', en: 'Creative Technology' }
 ];
 
 /* ------------------------------ ABOUT ----------------------------------- */
