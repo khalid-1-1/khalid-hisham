@@ -321,6 +321,19 @@ dialog.dlg--light { width: min(72rem, 100vw - 1rem); background: var(--bg); }
 .contact__list { display: grid; gap: 0; }
 .contact .k { font-family: var(--font-mono); font-size: var(--fs-xs); letter-spacing: 0.12em; text-transform: uppercase; color: var(--text-faint); }
 :root[lang="ar"] .contact .k { font-family: var(--font-arabic); letter-spacing: 0; text-transform: none; font-size: var(--fs-sm); }
+/* The back-to-top button floats in the inline-end corner (20px in, 3rem wide). Where
+   the container's edge is closer to the viewport edge than that, keep the copy column
+   out of the button's way so it never lands on a control. */
+@media (max-width: 1335px) {
+  .mail-line,
+  .contact__row { padding-inline-end: max(0px, calc(76px - var(--gutter) - max(0px, (100vw - var(--container)) / 2))); }
+}
+/* Phones: with the lane reserved, the address stays on two lines at a smaller size
+   and without the arrow icon taking a share of its width. */
+@media (max-width: 480px) {
+  .mail-link { font-size: var(--fs-sm); }
+  .mail-link .icon { display: none; }
+}
 .contact__row .v { display: flex; align-items: center; gap: var(--sp-3); font-family: var(--font-latin-display); }
 .contact__row .v > a { direction: ltr; unicode-bidi: isolate; }
 .contact__row a.v:hover { color: var(--accent-text); }
