@@ -232,14 +232,6 @@ html.js .hero__name .line > span { transform: translateY(105%); animation: line-
 .lab-card p { color: var(--text-dim); font-size: var(--fs-sm); line-height: 1.6; }
 .lab-card__ctl { display: flex; gap: var(--sp-2); align-items: flex-start; font-size: var(--fs-xs); color: var(--text-faint); }
 .lab-card__ctl .icon { width: 1rem; height: 1rem; margin-block-start: 0.15rem; }
-.lab-card__credit {
-  display: inline-flex; align-items: center; gap: var(--sp-2); align-self: flex-start; width: fit-content;
-  padding: 0.4rem 0.7rem; border: 1px solid var(--line-2); border-radius: var(--r-pill);
-  font-family: var(--font-mono); font-size: var(--fs-xs); color: var(--text-dim);
-}
-:root[lang="ar"] .lab-card__credit { font-family: var(--font-arabic); font-size: var(--fs-sm); }
-.lab-card__credit .icon { width: 0.95rem; height: 0.95rem; color: var(--accent-text); }
-.lab-card__credit:hover { color: var(--text); border-color: var(--accent-line); background: var(--accent-soft); }
 .lab-card__actions { display: flex; flex-wrap: wrap; gap: var(--sp-2); margin-block-start: auto; padding-block-start: var(--sp-3); }
 .empty { padding: var(--sp-12) var(--sp-6); text-align: center; color: var(--text-dim); border: 1px dashed var(--line-2); border-radius: var(--r-lg); }
 
@@ -343,7 +335,6 @@ dialog.dlg--light { width: min(72rem, 100vw - 1rem); background: var(--bg); }
 
 /* touch-target hardening */
 .layer { min-height: 2.75rem; }
-.lab-card__credit { min-height: 2.25rem; }
 
 /* audio groups */
 #audio-list { display: grid; gap: var(--sp-10); }

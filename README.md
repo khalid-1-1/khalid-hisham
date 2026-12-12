@@ -3,10 +3,6 @@
 </p>
 
 <p align="center">
-  <img src="https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSHFOQZUCyKiyKlq2a8D7S_cQQt4FyFTVqd-asxFKyLNUTpoyLx" width="130" alt="ARAB code eagle logo" />
-</p>
-
-<p align="center">
   <b>Software Developer from Egypt 🇪🇬 · Surveying &amp; Digital Mapping Student</b><br/>
   I build web experiences, automation systems, interactive tools, and spatial software.
 </p>
@@ -16,7 +12,6 @@
   <a href="https://github.com/khalid-1-1"><img src="https://img.shields.io/badge/GitHub-06141B?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
   <a href="https://www.linkedin.com/in/khalid-hisham-9a4353376"><img src="https://img.shields.io/badge/LinkedIn-087E8B?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://t.me/khalid_asta"><img src="https://img.shields.io/badge/Telegram-1597B5?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
-  <a href="https://arab-web.vercel.app/u/K_1"><img src="https://img.shields.io/badge/ARAB%20WEB-0A7A62?style=for-the-badge&logo=vercel&logoColor=white" alt="ARAB WEB" /></a>
 </p>
 
 <p align="center">
@@ -32,22 +27,6 @@ I turn ideas into real, usable systems and keep improving them through experimen
 > I don't just learn technologies. I learn by building with them.
 
 **Workflow:** `Think → Design → Build → Test → Improve → Ship`
-
----
-
-## 🦅 ARAB code
-
-**ARAB code** is my digital identity on the web — a space where technology, creativity, and personal identity meet.
-
-| Color | Meaning |
-| :--- | :--- |
-| 🟢 Green | Identity · Growth · Technology |
-| 🟡 Gold | Character · Detail · Identity |
-| 🔵 Navy | Depth · Technology · Interface |
-
-<p align="center">
-  <a href="https://arab-web.vercel.app/u/K_1"><img src="https://img.shields.io/badge/🦅%20Visit%20My%20ARAB%20WEB%20Profile-10C98A?style=for-the-badge&labelColor=06141B" alt="ARAB WEB profile" /></a>
-</p>
 
 ---
 
@@ -102,11 +81,15 @@ A platform concept for organizing projects, tasks, clients, and daily operations
 
 ## 🎮 Interactive Experiences
 
-| Experience | Technology |
+Nine experiments in the lab: five games and four tools.
+
+| Game | Technology |
 | :--- | :--- |
 | 🏎️ 3D Road Rush | Three.js · WebGL · JavaScript |
-| 🏁 Racing 3D | Three.js · WebGL · JavaScript |
 | 🧠 Memory Game | HTML · CSS · JavaScript |
+| ♟️ Chess Ultra | JavaScript · Web Workers · Web Audio |
+| ⭕ Tic-Tac-Toe (XO) | HTML · CSS · JavaScript |
+| 🚀 Space Defender | Canvas · JavaScript · Web Audio |
 
 All experiences run directly in the browser.
 
@@ -117,6 +100,7 @@ All experiences run directly in the browser.
 | 🔳 QR Generator | Create customized QR codes and export them as images | Canvas · JavaScript |
 | 🎨 Color Studio | Explore palettes, gradients, and contrast with CSS-ready values | CSS · Color Systems |
 | ⏱️ Pomodoro | Focus timer with tasks, statistics, and sounds | JavaScript · LocalStorage |
+| 🔤 Arabic Toolkit | Numbers and amounts in words, diacritic stripping, Hijri dates, Arabic links | JavaScript · Arabic |
 
 ---
 
@@ -176,7 +160,7 @@ I'm interested in how software can make spatial information more useful, interac
 ---
 
 <p align="center">
-  <b>🦅 ARAB code × KHALID HISHAM</b><br/>
+  <b>KHALID HISHAM</b><br/>
   <i>Code. Create. Explore. Evolve.</i>
 </p>
 
