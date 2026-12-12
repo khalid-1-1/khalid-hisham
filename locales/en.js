@@ -13,11 +13,12 @@ export default {
   'theme.switch': 'Toggle dark / light theme',
 
   'hero.role': 'Digital Architect · Creative Technologist',
-  'hero.name': '<span class="line"><span>Khalid</span></span><span class="line"><span>Hisham<sup>®</sup></span></span>',
+  'hero.name': '<span class="line"><span>Khalid</span></span><span class="line"><span>Hisham</span></span>',
   'hero.lede': 'I build <b>software, automation systems, digital tools and interactive experiences</b> for the web — and study <b>Surveying &amp; Digital Mapping</b> at Benha University to connect code with place and geospatial data.',
   'hero.cta.work': 'Explore work', 'hero.cta.contact': 'Get in touch',
   'hero.scroll': 'Scroll',
   'hero.card': 'Khalid Hisham · Benha Univ.',
+  'hero.portrait.alt': 'Portrait of Khalid Hisham',
   'hud.location': 'LOC', 'hud.time': 'CAIRO', 'hud.cursor': 'CURSOR', 'hud.scroll': 'SCROLL',
 
   'about.index': '01 — About', 'about.title': 'I learn by building.',
@@ -60,12 +61,12 @@ export default {
   'certs.open': 'Enlarge certificate', 'certs.none': 'No certificates yet.',
 
   'lab.index': '06 — Lab', 'lab.title': 'Interactive Lab',
-  'lab.intro': 'Small games and tools I built myself. They run right in the browser — no download.',
+  'lab.intro': 'Small games and tools that run right in the browser — no download. Some I built myself, some are built on code from the ARAB WEB platform, and every card says which.',
   'lab.filter.all': 'All', 'lab.filter.game': 'Games', 'lab.filter.tool': 'Tools',
   'lab.search': 'Search the lab…', 'lab.search.label': 'Search',
   'lab.kind.game': 'Game', 'lab.kind.tool': 'Tool',
   'lab.open': 'Open here', 'lab.play': 'Play now', 'lab.newtab': 'Own page', 'lab.soon': 'Coming soon',
-  'lab.empty': 'No matching experiments.', 'lab.credit': 'Code from ARAB WEB platform',
+  'lab.empty': 'No matching experiments.', 'lab.credit': 'Base code from the ARAB WEB platform',
   'lab.close': 'Close', 'lab.dialog': 'Experiment window',
 
   'journey.index': '07 — Journey', 'journey.title': 'From childhood to today',

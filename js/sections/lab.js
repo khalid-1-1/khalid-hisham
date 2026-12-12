@@ -26,7 +26,7 @@ function card(it, i) {
       <h3>${L(it.title)}</h3><p>${L(it.description)}</p>
       ${it.ctl ? `<p class="lab-card__ctl">${icon('gamepad')}<span>${L(it.ctl)}</span></p>` : ''}
       <div class="chip-row">${(it.tags || []).map((x) => `<span class="chip">${esc(x)}</span>`).join('')}</div>
-      ${it.credit ? `<a class="lab-card__credit" href="${esc(it.credit)}" target="_blank" rel="noopener noreferrer">${t('lab.credit')}</a>` : ''}
+      ${it.credit ? `<a class="lab-card__credit" href="${esc(it.credit)}" target="_blank" rel="noopener noreferrer">${icon('code')}<span>${t('lab.credit')}</span>${icon('arrow-up-right')}</a>` : ''}
       <div class="lab-card__actions">${open}</div>
     </div></article>`;
 }
