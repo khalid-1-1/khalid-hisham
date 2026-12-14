@@ -12,6 +12,7 @@
   <a href="https://github.com/khalid-1-1"><img src="https://img.shields.io/badge/GitHub-06141B?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
   <a href="https://www.linkedin.com/in/khalid-hisham-9a4353376"><img src="https://img.shields.io/badge/LinkedIn-087E8B?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://t.me/khalid_asta"><img src="https://img.shields.io/badge/Telegram-1597B5?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
+  <a href="https://www.tiktok.com/@khalid_hisham_official"><img src="https://img.shields.io/badge/TikTok-08252B?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok" /></a>
 </p>
 
 <p align="center">

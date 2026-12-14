@@ -34,6 +34,7 @@ export const socials = [
   { id: 'whatsapp',  icon: 'whatsapp',  href: 'https://wa.me/201094647840',                              label: 'WhatsApp' },
   { id: 'instagram', icon: 'instagram', href: 'https://instagram.com/khalid_gaballah',                   label: 'Instagram' },
   { id: 'facebook',  icon: 'facebook',  href: 'https://www.facebook.com/Jhulio.900',                     label: 'Facebook' },
+  { id: 'tiktok',    icon: 'tiktok',    href: 'https://www.tiktok.com/@khalid_hisham_official',          label: 'TikTok' },
   { id: 'email',     icon: 'mail',      href: 'mailto:khalidhishamali@gmail.com',                        label: 'Email' }
 ];
 
