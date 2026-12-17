@@ -32,7 +32,7 @@ export const projects = [
       { ar: 'لوحة تحكم لتنصيب البوت وإدارته', en: 'Dashboard to install and manage the bot' }
     ],
     tech: ['Node.js', 'JavaScript', 'WhatsApp Web API'],
-    demo: 'https://asta-bot.khalid-hisham.workers.dev',
+    demo: 'https://astabot.indevs.in',
     github: 'https://github.com/khalid-1-1/Asta-Bot',
     image: null
   },
