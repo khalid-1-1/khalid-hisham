@@ -78,7 +78,7 @@ export const projects = [
       { ar: 'حفظ المشاريع محليًا وتصدير النقاط', en: 'Save projects locally and export points' }
     ],
     tech: ['React', 'TypeScript', 'Leaflet', 'Proj4js'],
-    demo: 'https://noqta-geo.sovereign-x-8681.chatgpt.site', github: null, image: null
+    demo: 'https://noqta-geo.vercel.app', github: null, image: null
   }
 ];
 
