@@ -61,8 +61,8 @@ export const projects = [
   {
     id: 'surveyor-toolbox',
     icon: 'compass',
-    status: 'dev',
-    title: { ar: 'صندوق أدوات المساح', en: 'Surveyor Toolbox' },
+    status: 'live',
+    title: { ar: 'نقطة | NOQTA Geo', en: 'NOQTA Geo' },
     tagline: { ar: 'حاسبات مساحية مع عرض تفاعلي على الخريطة', en: 'Surveying calculators with interactive map output' },
     summary: {
       ar: 'منصة ويب تقدم حاسبات مساحية متقدمة مع عرض النتائج تفاعلياً على الخريطة، لمساعدة الطلاب والمهندسين في الحسابات الحقلية والمكتبية.',
@@ -75,10 +75,10 @@ export const projects = [
     features: [
       { ar: 'حاسبات مساحية للحسابات الحقلية والمكتبية', en: 'Calculators for field and office computations' },
       { ar: 'عرض النتائج على خريطة تفاعلية', en: 'Results visualised on an interactive map' },
-      { ar: 'تطبيق ويب تقدمي (PWA)', en: 'Installable as a Progressive Web App' }
+      { ar: 'حفظ المشاريع محليًا وتصدير النقاط', en: 'Save projects locally and export points' }
     ],
-    tech: ['React', 'Next.js', 'Leaflet', 'Proj4js', 'Turf.js', 'PostGIS', 'PWA'],
-    demo: null, github: null, image: null
+    tech: ['React', 'TypeScript', 'Leaflet', 'Proj4js'],
+    demo: 'https://noqta-geo.sovereign-x-8681.chatgpt.site', github: null, image: null
   }
 ];
 
