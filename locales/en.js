@@ -45,7 +45,7 @@ export default {
   'gis.note': 'Synthetic terrain generated in your browser — move the pointer or drag a finger across the map to read elevation.',
   'gis.map.label': 'Interactive synthetic terrain map',
   'gis.col.software': 'Engineering software', 'gis.col.web': 'Planned web stack',
-  'gis.col.web.note': 'Technologies for Surveyor Toolbox — the project is in preparation and not yet published.',
+  'gis.col.web.note': 'NOQTA Geo uses Leaflet for maps and Proj4js for coordinate conversion.',
   'gis.col.rs': 'Remote sensing',
   'gis.col.rs.text': 'Completed two NASA ARSET trainings in remote-sensing fundamentals.',
   'gis.col.rs.link': 'View certificates',
