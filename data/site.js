@@ -100,8 +100,8 @@ export const timeline = [
     title: { ar: 'شهادتان من NASA ARSET', en: 'Two NASA ARSET certificates' },
     text: { ar: 'إتمام تدريبين في أساسيات الاستشعار عن بعد.', en: 'Completed two trainings in remote sensing fundamentals.' } },
   { when: { ar: 'التالي', en: 'Next' }, future: true,
-    title: { ar: 'صندوق أدوات المساح ومنصة كورد', en: 'Surveyor Toolbox & Kurd Platform' },
-    text: { ar: 'مشروعان قيد التجهيز ولم يُنشرا بعد.', en: 'Two projects in preparation — not published yet.' } }
+    title: { ar: 'نقطة ومنصة كورد', en: 'NOQTA Geo & Kurd Platform' },
+    text: { ar: 'نسخة نقطة التجريبية متاحة الآن، ومنصة كورد قيد التطوير.', en: 'NOQTA Geo is available to try. Kurd Platform is in development.' } }
 ];
 
 /* -------------------------------- GIS ----------------------------------- */
@@ -123,7 +123,7 @@ export const gis = {
     { name: 'ArcGIS', icon: 'globe' }, { name: 'AutoCAD', icon: 'compass' }
   ],
   webStack: [
-    { name: 'Leaflet', icon: 'map', planned: true }, { name: 'Proj4js', icon: 'compass', planned: true },
+    { name: 'Leaflet', icon: 'map', planned: false }, { name: 'Proj4js', icon: 'compass', planned: false },
     { name: 'Turf.js', icon: 'layers', planned: true }, { name: 'PostGIS', icon: 'database', planned: true }
   ],
   path: [
