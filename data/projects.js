@@ -11,8 +11,53 @@
    ========================================================================== */
 export const projects = [
   {
-    id: 'asta-bot',
+    id: 'surveyor-toolbox',
     featured: true,
+    icon: 'compass',
+    status: 'dev',
+    title: { ar: 'نقطة | NOQTA Geo', en: 'NOQTA Geo' },
+    tagline: { ar: 'حاسبات مساحية مع عرض تفاعلي على الخريطة', en: 'Surveying calculators with interactive map output' },
+    summary: {
+      ar: 'منصة ويب تقدم حاسبات مساحية متقدمة مع عرض النتائج تفاعلياً على الخريطة، لمساعدة الطلاب والمهندسين في الحسابات الحقلية والمكتبية.',
+      en: 'A web platform of advanced surveying calculators that plot their results on an interactive map — built for students and engineers doing field and office computations.'
+    },
+    problem: {
+      ar: 'الحسابات المساحية تُنفَّذ غالباً في حاسبات منفصلة بلا عرض مكاني، فيصعب التحقق من النتائج بصرياً.',
+      en: 'Surveying computations usually live in separate calculators with no spatial view, which makes results hard to verify visually.'
+    },
+    features: [
+      { ar: 'حاسبات مساحية للحسابات الحقلية والمكتبية', en: 'Calculators for field and office computations' },
+      { ar: 'عرض النتائج على خريطة تفاعلية', en: 'Results visualised on an interactive map' },
+      { ar: 'حفظ المشاريع محليًا وتصدير النقاط', en: 'Save projects locally and export points' }
+    ],
+    tech: ['React', 'TypeScript', 'Leaflet', 'Proj4js'],
+    demo: 'https://noqta-geo.vercel.app', github: null, image: null
+  },
+  {
+    id: 'arab-code',
+    icon: 'code',
+    status: 'live',
+    title: { ar: 'منصة عرب كود', en: 'Arab Code' },
+    tagline: { ar: 'منصة عربية لنشر المشاريع والأكواد', en: 'An Arabic-first platform for publishing code projects' },
+    summary: {
+      ar: 'منصة عربية من تطوير فريق BMG، تنشر فيها مشروعك كامل أو مقتطف كود مع معاينة مباشرة ونسخ للكود، وتتصفح أعمال المطورين العرب وتناقشها معهم.',
+      en: "An Arabic-first platform built by the BMG team: publish a full project or a code snippet with a live preview and copyable source, then browse and discuss other Arab developers' work."
+    },
+    problem: {
+      ar: 'أعمال المطور العربي تتفرق بين مستودعات ومقتطفات على منصات إنجليزية، ومفيش مكان واحد بالعربي يعرض المشروع شغّال جنب الكود بتاعه.',
+      en: "An Arab developer's work scatters across repos and snippets on English-first platforms, with no single Arabic place that shows a project running next to its code."
+    },
+    features: [
+      { ar: 'نشر مشروع كامل أو صفحة HTML وCSS أو مقتطف JavaScript', en: 'Publish a full project, an HTML/CSS page, or a JavaScript snippet' },
+      { ar: 'معاينة المشروع بالحجم الكامل ونسخ الكود من المتصفح', en: 'Full-size preview and copy-the-code in the browser' },
+      { ar: 'مجتمع للمناقشة ومساعد ذكي داخل المنصة', en: 'Community discussion and an in-platform assistant' },
+      { ar: 'واجهة عربية كاملة مع تبديل اللغة', en: 'Fully Arabic interface with a language switch' }
+    ],
+    tech: ['Next.js', 'React', 'Vercel'],
+    demo: 'https://arabcode.bmg-inc.web.id', github: null, image: null
+  },
+  {
+    id: 'asta-bot',
     icon: 'bot',
     status: 'live',
     title: { ar: 'بوت أستا', en: 'Asta Bot' },
@@ -35,50 +80,6 @@ export const projects = [
     demo: 'https://astabot.indevs.in',
     github: 'https://github.com/khalid-1-1/Asta-Bot',
     image: null
-  },
-  {
-    id: 'kurd-platform',
-    icon: 'layers',
-    status: 'concept',
-    title: { ar: 'منصة كورد', en: 'Kurd Platform' },
-    tagline: { ar: 'منصة لإدارة المشاريع والمهام والعملاء', en: 'Project, task & client management platform' },
-    summary: {
-      ar: 'منصة متكاملة لإدارة المشاريع والمهام والعملاء، مصممة لتنظيم سير العمل وأتمتة المهام اليومية.',
-      en: 'An all-in-one platform for projects, tasks and clients — designed to organise workflow and automate daily operations.'
-    },
-    problem: {
-      ar: 'تتشتت المشاريع والمهام وبيانات العملاء بين أدوات متفرقة، فيضيع الوقت في التنسيق بدل العمل.',
-      en: 'Projects, tasks and client data end up scattered across separate tools, so time goes into coordination instead of work.'
-    },
-    features: [
-      { ar: 'إدارة المشاريع والمهام في مكان واحد', en: 'Projects and tasks in one place' },
-      { ar: 'إدارة العملاء', en: 'Client management' },
-      { ar: 'أتمتة المهام اليومية', en: 'Automation of daily tasks' }
-    ],
-    tech: ['React', 'Node.js', 'Express', 'MongoDB', 'JavaScript', 'HTML'],
-    demo: null, github: null, image: null
-  },
-  {
-    id: 'surveyor-toolbox',
-    icon: 'compass',
-    status: 'live',
-    title: { ar: 'نقطة | NOQTA Geo', en: 'NOQTA Geo' },
-    tagline: { ar: 'حاسبات مساحية مع عرض تفاعلي على الخريطة', en: 'Surveying calculators with interactive map output' },
-    summary: {
-      ar: 'منصة ويب تقدم حاسبات مساحية متقدمة مع عرض النتائج تفاعلياً على الخريطة، لمساعدة الطلاب والمهندسين في الحسابات الحقلية والمكتبية.',
-      en: 'A web platform of advanced surveying calculators that plot their results on an interactive map — built for students and engineers doing field and office computations.'
-    },
-    problem: {
-      ar: 'الحسابات المساحية تُنفَّذ غالباً في حاسبات منفصلة بلا عرض مكاني، فيصعب التحقق من النتائج بصرياً.',
-      en: 'Surveying computations usually live in separate calculators with no spatial view, which makes results hard to verify visually.'
-    },
-    features: [
-      { ar: 'حاسبات مساحية للحسابات الحقلية والمكتبية', en: 'Calculators for field and office computations' },
-      { ar: 'عرض النتائج على خريطة تفاعلية', en: 'Results visualised on an interactive map' },
-      { ar: 'حفظ المشاريع محليًا وتصدير النقاط', en: 'Save projects locally and export points' }
-    ],
-    tech: ['React', 'TypeScript', 'Leaflet', 'Proj4js'],
-    demo: 'https://noqta-geo.vercel.app', github: null, image: null
   }
 ];
 
