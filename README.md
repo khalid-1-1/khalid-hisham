@@ -74,9 +74,9 @@ More than a portfolio — an ongoing experiment combining development, design, g
 Surveying calculations, mapping utilities, and spatial workflows as interactive web experiences — combining my academic field with software development.
 `React` · `Next.js` · `Leaflet` · `Proj4js` · `Turf.js` · `PostGIS` · `PWA`
 
-### 📋 Kurd Platform
-A platform concept for organizing projects, tasks, clients, and daily operations.
-`React` · `Node.js` · `Express` · `MongoDB`
+### 🌐 [Arab Code](https://arabcode.bmg-inc.web.id)
+An Arabic-first platform where developers publish and share code projects: full projects or snippets with a live preview, copyable source, community discussion, and an in-platform assistant. Built by the **BMG team**.
+`Next.js` · `React` · `Vercel`
 
 ---
 

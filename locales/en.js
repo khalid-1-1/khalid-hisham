@@ -32,7 +32,7 @@ export default {
   'projects.intro': 'Three projects, shown with their real status: what\'s published links out, what isn\'t yet is labelled honestly.',
   'projects.problem': 'The problem', 'projects.features': 'Key features', 'projects.tech': 'Tech', 'projects.status': 'Status',
   'projects.details': 'View details', 'projects.demo': 'Live demo', 'projects.github': 'Code on GitHub',
-  'projects.status.live': 'Available', 'projects.status.dev': 'In preparation', 'projects.status.concept': 'Concept',
+  'projects.status.live': 'Available', 'projects.status.dev': 'In development', 'projects.status.concept': 'Concept',
   'projects.note.dev': 'Not published yet — no public links for now.',
   'projects.note.concept': 'Still at the design stage — not published yet.',
   'projects.close': 'Close', 'projects.casestudy': 'Case study',

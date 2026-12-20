@@ -32,7 +32,7 @@ export default {
   'projects.intro': 'ثلاثة مشاريع بحالتها الحقيقية: ما نُشر يظهر برابطه، وما لم يُنشر بعد يظهر بوضوح كذلك.',
   'projects.problem': 'المشكلة', 'projects.features': 'أهم المميزات', 'projects.tech': 'التقنيات', 'projects.status': 'الحالة',
   'projects.details': 'عرض التفاصيل', 'projects.demo': 'تجربة مباشرة', 'projects.github': 'الكود على GitHub',
-  'projects.status.live': 'متاح', 'projects.status.dev': 'قيد التجهيز', 'projects.status.concept': 'مفهوم',
+  'projects.status.live': 'متاح', 'projects.status.dev': 'قيد التطوير', 'projects.status.concept': 'مفهوم',
   'projects.note.dev': 'غير منشور بعد — لا توجد روابط عامة حالياً.',
   'projects.note.concept': 'ما زال في مرحلة التصميم — لم يُنشر بعد.',
   'projects.close': 'إغلاق', 'projects.casestudy': 'دراسة حالة',
