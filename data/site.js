@@ -100,8 +100,8 @@ export const timeline = [
     title: { ar: 'شهادتان من NASA ARSET', en: 'Two NASA ARSET certificates' },
     text: { ar: 'إتمام تدريبين في أساسيات الاستشعار عن بعد.', en: 'Completed two trainings in remote sensing fundamentals.' } },
   { when: { ar: 'التالي', en: 'Next' }, future: true,
-    title: { ar: 'نقطة ومنصة كورد', en: 'NOQTA Geo & Kurd Platform' },
-    text: { ar: 'نسخة نقطة التجريبية متاحة الآن، ومنصة كورد قيد التطوير.', en: 'NOQTA Geo is available to try. Kurd Platform is in development.' } }
+    title: { ar: 'نقطة', en: 'NOQTA Geo' },
+    text: { ar: 'النسخة التجريبية متاحة الآن، والتطوير مستمر خطوة بخطوة.', en: 'The demo is available to try, with development continuing step by step.' } }
 ];
 
 /* -------------------------------- GIS ----------------------------------- */
