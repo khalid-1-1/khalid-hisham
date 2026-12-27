@@ -1,0 +1,151 @@
+/* ==========================================================================
+   NETWORK — the marks that build the letter K (js/sections/network.js)
+   Everything is sized in cqw against the stage, so one layout works from a
+   320px phone to a desktop without a single extra breakpoint.
+   ========================================================================== */
+.net { display: grid; justify-items: center; gap: var(--sp-6); }
+
+.net__stage {
+  position: relative;
+  width: 100%;
+  max-width: 40rem;
+  aspect-ratio: 1;
+  container-type: inline-size;
+  isolation: isolate;
+  touch-action: pan-y;
+  user-select: none;
+  -webkit-user-select: none;
+}
+/* soft pool of accent light behind the mark */
+.net__stage::before {
+  content: "";
+  position: absolute;
+  inset: 6%;
+  z-index: -1;
+  border-radius: 50%;
+  background: radial-gradient(circle, var(--accent-soft) 0%, transparent 68%);
+  opacity: 0.85;
+  pointer-events: none;
+}
+
+/* ---------- the marks --------------------------------------------------- */
+.net__mark {
+  position: absolute;
+  inset-block-start: 50%;
+  inset-inline-start: 50%;
+  display: grid;
+  place-items: center;
+  width: var(--d, 8cqw);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  border: 1px solid var(--line-2);
+  background: var(--surface);
+  color: var(--text);
+  transform: translate(-50%, -50%);
+  opacity: 0; /* JS paints the first frame; this only stops a pre-JS flash */
+  will-change: transform, opacity;
+  transition: color var(--dur-base) var(--ease-out), background var(--dur-base) var(--ease-out),
+              border-color var(--dur-base) var(--ease-out), box-shadow var(--dur-base) var(--ease-out);
+}
+.net__mark .icon {
+  width: 50%;
+  height: 50%;
+  stroke-width: 1.6;
+  transition: transform var(--dur-base) var(--ease-out);
+}
+.net__mark:is(:hover, :focus-visible) {
+  color: var(--accent-text);
+  border-color: var(--accent-line);
+  background: var(--accent-soft);
+  z-index: 3;
+}
+.net__mark:is(:hover, :focus-visible) .icon { transform: scale(1.12); }
+
+/* the marks borrow the logo's colour while they build it */
+.net__mark.is-forming {
+  color: var(--accent-text);
+  border-color: var(--accent-line);
+  background: transparent;
+}
+
+/* the pressed mark, grown to the centre */
+.net__mark.is-chosen {
+  color: var(--accent-ink);
+  background: var(--accent);
+  border-color: var(--accent);
+  box-shadow: var(--shadow-glow);
+  z-index: 4;
+}
+.net__mark.is-chosen .icon { width: 42%; height: 42%; stroke-width: 1.5; }
+
+/* name on hover / keyboard focus — never on touch, where it would stick */
+.net__mark::after {
+  content: attr(data-label);
+  position: absolute;
+  inset-block-start: 100%;
+  inset-inline-start: 50%;
+  translate: -50% 0.35rem;
+  padding: 0.15rem 0.6rem;
+  border-radius: var(--r-pill);
+  background: var(--text);
+  color: var(--bg);
+  font-family: var(--font-latin-body);
+  font-size: var(--fs-2xs);
+  line-height: 1.7;
+  letter-spacing: 0.01em;
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity var(--dur-fast) var(--ease-out);
+  z-index: 5;
+}
+.net__mark:focus-visible::after { opacity: 1; }
+@media (hover: hover) { .net__mark:hover::after { opacity: 1; } }
+.net__mark.is-chosen::after { content: none; }
+
+/* ---------- the revealed link ------------------------------------------- */
+.net__chosen {
+  position: absolute;
+  inset-block-start: 61%;
+  inset-inline-start: 50%;
+  translate: -50% 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.45rem 0.95rem;
+  border-radius: var(--r-pill);
+  border: 1px solid var(--line-2);
+  background: var(--bg);
+  color: var(--text);
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  line-height: 1.4;
+  white-space: nowrap;
+  box-shadow: var(--shadow-1);
+  z-index: 6;
+  transition: color var(--dur-fast), border-color var(--dur-fast);
+}
+.net__chosen:hover { color: var(--accent-text); border-color: var(--accent-line); }
+.net__chosen .icon { width: 0.9rem; height: 0.9rem; }
+[dir="rtl"] .net__chosen .icon { transform: scaleX(-1); }
+
+/* ---------- caption ----------------------------------------------------- */
+.net__hint {
+  max-width: 34rem;
+  text-align: center;
+  font-family: var(--font-mono);
+  font-size: var(--fs-xs);
+  letter-spacing: 0.06em;
+  color: var(--text-faint);
+  text-wrap: balance;
+}
+:root[lang="ar"] .net__hint {
+  font-family: var(--font-arabic);
+  letter-spacing: 0;
+  font-size: var(--fs-sm);
+}
+
+@media (max-width: 560px) {
+  .net__stage { max-width: 100%; }
+  .net__hint { max-width: 22rem; }
+}

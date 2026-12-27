@@ -60,6 +60,7 @@
 <link rel="stylesheet" href="css/base.css">
 <link rel="stylesheet" href="css/components.css">
 <link rel="stylesheet" href="css/sections.css">
+<link rel="stylesheet" href="css/network.css">
 <link rel="modulepreload" href="js/main.js">
 </head>
 <body>
@@ -119,6 +120,23 @@
   </section>
 
   <div class="marquee" aria-hidden="true"><div class="marquee__track" id="marquee-track"></div></div>
+
+  <!-- ============ NETWORK ============ -->
+  <section id="network" class="section network" aria-labelledby="network-title">
+    <div class="container">
+      <div class="sec-head reveal">
+        <span class="eyebrow" data-i18n="network.index">الحضور الرقمي</span>
+        <h2 id="network-title" data-i18n="network.title">نقطة واحدة، وكل وصلاتي تبدأ منها.</h2>
+        <p data-i18n="network.intro"></p>
+      </div>
+      <div class="net">
+        <div class="net__stage" id="net-stage" dir="ltr" role="group" data-i18n-attr="aria-label:network.group" aria-label="شبكة الأدوات والحسابات">
+          <a class="net__chosen" id="net-chosen" aria-live="polite" hidden></a>
+        </div>
+        <p class="net__hint" data-i18n="network.hint"></p>
+      </div>
+    </div>
+  </section>
 
   <!-- ============ ABOUT ============ -->
   <section id="about" class="section" aria-labelledby="about-title">

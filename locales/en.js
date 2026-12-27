@@ -21,6 +21,13 @@ export default {
   'hero.portrait.alt': 'Portrait of Khalid Hisham',
   'hud.location': 'LOC', 'hud.time': 'CAIRO', 'hud.cursor': 'CURSOR', 'hud.scroll': 'SCROLL',
 
+  'network.index': 'Digital presence',
+  'network.title': 'One point. Every link starts here.',
+  'network.intro': 'Every tool and account I work with, in one place — the marks themselves build the first letter of my name. Press a mark to see its name and open its link.',
+  'network.hint': 'Move the pointer over the network, and press any mark to see its name and link.',
+  'network.group': 'Tools and accounts network',
+  'network.open': 'Open link',
+
   'about.index': '01 — About', 'about.title': 'I learn by building.',
   'about.lead': 'I\'m <em>Khalid Hisham</em> — a student at the Faculty of Arts, Benha University, majoring in Surveying &amp; Digital Mapping. I turn ideas into systems, tools and experiences people actually use, then improve them through testing.',
   'about.body': 'My work sits between programming, web development, automation and digital mapping. I care that every project has its own character — and that it\'s fast, clear and easy to maintain.',
