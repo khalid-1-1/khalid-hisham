@@ -1,10 +1,11 @@
 /* ==========================================================================
    NETWORK — the marks that make up the K.
-   The composition is the letter K: a stem of 7 marks and two arms of 7, so
-   his initial is the centre of the section and reads at a glance. The marks
-   assemble into the K when the section comes into view, drift a little with
-   the pointer, show their name on hover/focus, and a press grows the mark to
-   the centre and reveals its link.
+   The composition is the letter K: a stem of 7 marks and two arms of 6, so
+   his initial is the centre of the section and reads at a glance. The three
+   strokes meet at one point — the stem's middle mark — and each arm's tip
+   lands level with the end of the stem. The marks assemble into the K when the
+   section comes into view, drift a little with the pointer, show their name on
+   hover/focus, and a press grows the mark to the centre and reveals its link.
    One requestAnimationFrame loop, no dependencies, nothing painted while the
    section is off-screen or once it has settled.
    ========================================================================== */
@@ -15,16 +16,21 @@ import { icon } from '../ui/icons.js';
 
 /* --------------------------------------------------------------- geometry */
 /** Design units: the stage is 1000 units wide (100cqw), so 10 units = 1cqw. */
-const STEM_X = -285;      // the vertical stroke
-const STEM_TOP = -310;
-const STEM_BOTTOM = 310;
-const STEM_N = 7;
+const GAP = 7;            // the sliver of air every two marks keep between them
+const STEM_N = 7;         // the vertical stroke
 const STEM_SIZE = 96;
-const TIP_X = 330;        // both arms run from the stem to here
-const TIP_Y = 310;
-const ARM_N = 7;
+const STEM_STEP = STEM_SIZE + GAP;
+const STEM_TOP = -(STEM_STEP * (STEM_N - 1)) / 2;
+const STEM_BOTTOM = -STEM_TOP;
+const STEM_X = -285;      // one x for the whole stem
+const ARM_N = 6;          // one mark shorter than the stem: a K, not a Y
 const ARM_SIZE = 90;
-const ARM_START = 0.15;   // keeps the arms clear of the stem's middle mark
+const ARM_STEP = ARM_SIZE + GAP;
+const ARM_START = (STEM_SIZE + ARM_SIZE) / 2 + GAP; // from the junction, so the
+                                                    // first arm mark sits one gap
+                                                    // off the stem's middle mark
+const ARM_ANGLE = 32;     // degrees off horizontal; over ARM_START + 5 * ARM_STEP
+                          // this puts each tip level with the end of the stem
 const SCALE = 1.05;       // the whole letter, so it fills the stage on a phone
 const CHOSEN_SIZE = 230;  // what a pressed mark grows to
 const CHOSEN_HOLD = 9;    // seconds before it releases itself
@@ -35,17 +41,20 @@ const clamp01 = (v) => (v < 0 ? 0 : v > 1 ? 1 : v);
 const smooth = (v) => { v = clamp01(v); return v * v * (3 - 2 * v); };
 
 /** [x, y, diameter] for every mark, in reading order: stem, upper arm, lower.
- *  The result is centred on its own bounding box and scaled, so the letter
- *  stays optically centred and keeps the same proportions at every width. */
+ *  Both arms radiate from the stem's middle mark, so the stem, the upper arm
+ *  and the lower arm meet at that one point. The result is centred on its own
+ *  bounding box and scaled, so the letter stays optically centred and keeps
+ *  the same proportions at every width. */
 function kLayout() {
   const raw = [];
+  const rad = (ARM_ANGLE * Math.PI) / 180;
   for (let i = 0; i < STEM_N; i += 1) {
-    raw.push([STEM_X, STEM_TOP + ((STEM_BOTTOM - STEM_TOP) * i) / (STEM_N - 1), STEM_SIZE]);
+    raw.push([STEM_X, STEM_TOP + STEM_STEP * i, STEM_SIZE]);
   }
-  for (const dir of [-1, 1]) {
+  for (const dir of [-1, 1]) {   // upper arm, then lower arm
     for (let i = 0; i < ARM_N; i += 1) {
-      const at = ARM_START + ((1 - ARM_START) * i) / (ARM_N - 1);
-      raw.push([STEM_X + (TIP_X - STEM_X) * at, dir * TIP_Y * at, ARM_SIZE]);
+      const reach = ARM_START + ARM_STEP * i;
+      raw.push([STEM_X + Math.cos(rad) * reach, dir * Math.sin(rad) * reach, ARM_SIZE]);
     }
   }
   const xs = raw.flatMap(([x, , s]) => [x - s / 2, x + s / 2]);
