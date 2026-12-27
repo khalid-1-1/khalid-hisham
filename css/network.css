@@ -130,22 +130,8 @@
 [dir="rtl"] .net__chosen .icon { transform: scaleX(-1); }
 
 /* ---------- caption ----------------------------------------------------- */
-.net__hint {
-  max-width: 34rem;
-  text-align: center;
-  font-family: var(--font-mono);
-  font-size: var(--fs-xs);
-  letter-spacing: 0.06em;
-  color: var(--text-faint);
-  text-wrap: balance;
-}
-:root[lang="ar"] .net__hint {
-  font-family: var(--font-arabic);
-  letter-spacing: 0;
-  font-size: var(--fs-sm);
-}
+/* The K is the whole section: no visible copy, no caption. */
 
 @media (max-width: 560px) {
   .net__stage { max-width: 100%; }
-  .net__hint { max-width: 22rem; }
 }
