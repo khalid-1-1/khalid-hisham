@@ -21,10 +21,7 @@ export default {
   'hero.portrait.alt': 'Portrait of Khalid Hisham',
   'hud.location': 'LOC', 'hud.time': 'CAIRO', 'hud.cursor': 'CURSOR', 'hud.scroll': 'SCROLL',
 
-  'network.index': 'Digital presence',
-  'network.title': 'One point. Every link starts here.',
-  'network.intro': 'Every tool and account I work with, in one place — the marks themselves build the first letter of my name. Press a mark to see its name and open its link.',
-  'network.hint': 'Move the pointer over the network, and press any mark to see its name and link.',
+  'network.heading': 'Digital presence — my tools and accounts',
   'network.group': 'Tools and accounts network',
   'network.open': 'Open link',
 
